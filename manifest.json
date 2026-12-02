@@ -1,0 +1,38 @@
+{
+  "name": "Mohammad Razeghi - Digikala Online Shop",
+  "short_name": "Razeghi Shop",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "description": "Mohammad Razeghi's Digikala-style online shop",
+  "theme_color": "#2b2b2b",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./Images/img-1.png",
+      "sizes": "350x350",
+      "type": "image/png"
+    },
+    {
+      "src": "./Images/img-2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "screenshots": [
+    {
+      "src": "./Images/img-3.jpg",
+      "sizes": "1920x1080",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Desktop Shop"
+    },
+    {
+      "src": "./Images/img-4.png",
+      "sizes": "500x500",
+      "type": "image/png",
+      "label": "Mobile Shop"
+    }
+  ]
+}

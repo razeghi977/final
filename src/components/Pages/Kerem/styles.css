@@ -1,0 +1,21 @@
+.pixar.swiper {
+  width: 100%;
+  height: auto;
+}
+
+.pixar .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #ffff;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.pixar .swiper-slide img {
+  display: block;
+ 
+  object-fit: cover;
+}

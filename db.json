@@ -1,0 +1,5496 @@
+{
+  "mobile": [
+    {
+      "id": 1,
+      "titlex": "انتخاب موبایل",
+      "link": "https://www.digikala.com/landing/mobile/",
+      "dropdown": []
+    },
+    {
+      "id": 2,
+      "titlex": "گوشی های اپل",
+      "link": "https://www.digikala.com/landing/mobile/",
+      "dropdown": [
+        {
+          "id": 12,
+          "title": "آیفون16",
+          "link": "https://www.digikala.com/tags/iphone-16/",
+          "dropdown": []
+        },
+        {
+          "id": 13,
+          "title": "آیفون17",
+          "link": "https://www.digikala.com/tags/iphone-17/",
+          "dropdown": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titlex": "برندهای مختلف گوشی موبایل",
+      "link": "https://www.digikala.com/landing/mobile_brands/",
+      "dropdown": [
+        {
+          "id": 14,
+          "title": "گوشی سامسونگ",
+          "link": "https://www.digikala.com/search/category-mobile-phone/samsung/",
+          "dropdown": []
+        },
+        {
+          "id": 15,
+          "title": "گوشی شیاِئومی",
+          "link": "https://www.digikala.com/search/category-mobile-phone/xiaomi/",
+          "dropdown": []
+        },
+        {
+          "id": 16,
+          "title": "گوشی نوکیا",
+          "link": "https://www.digikala.com/search/category-mobile-phone/nokia/?sort=7",
+          "dropdown": []
+        },
+        {
+          "id": 17,
+          "title": "گوشی ریلمی",
+          "link": "https://www.digikala.com/search/category-mobile-phone/realme/",
+          "dropdown": []
+        },
+        {
+          "id": 18,
+          "title": "گوشی سایفر",
+          "link": "https://www.digikala.com/search/category-mobile-phone/cypher/",
+          "dropdown": []
+        },
+        {
+          "id": 19,
+          "title": "گوشی آنر",
+          "link": "https://www.digikala.com/search/category-mobile-phone/honor/",
+          "dropdown": []
+        },
+        {
+          "id": 20,
+          "title": "گوشی نانتینگ فون",
+          "link": "https://www.digikala.com/search/category-mobile-phone/nothing/",
+          "dropdown": []
+        },
+        {
+          "id": 21,
+          "title": "گوشی وکال",
+          "link": "https://www.digikala.com/search/category-mobile-phone/vocal/",
+          "dropdown": []
+        },
+        {
+          "id": 22,
+          "title": "گوشی موتورولا",
+          "link": "https://www.digikala.com/search/category-mobile-phone/motorola/",
+          "dropdown": []
+        },
+        {
+          "id": 23,
+          "title": "گوشی تی سی ال",
+          "link": "https://www.digikala.com/search/category-mobile-phone/TCL/",
+          "dropdown": []
+        },
+        {
+          "id": 24,
+          "title": "گوشی هوآوی",
+          "link": "https://www.digikala.com/search/category-mobile-phone/huawei/",
+          "dropdown": []
+        },
+        {
+          "id": 25,
+          "title": "گوشی دارپا",
+          "link": "https://www.digikala.com/search/category-mobile-phone/daria/",
+          "dropdown": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titlex": "برندهای برتر",
+      "link": "https://www.digikala.com/search/category-mobile-phone/",
+      "dropdown": [
+        {
+          "id": 26,
+          "title": "سامسونگ",
+          "link": "https://www.digikala.com/brand/samsung/"
+        },
+        {
+          "id": 27,
+          "title": "اپل",
+          "link": "https://www.digikala.com/landing/apple-shop/"
+        },
+        {
+          "id": 28,
+          "title": "آنر",
+          "link": "https://www.digikala.com/brand-landing/honor/"
+        },
+        {
+          "id": 29,
+          "title": "هوآووی",
+          "link": "https://www.digikala.com/brand/huawei/"
+        },
+        {
+          "id": 30,
+          "title": "ریلمی",
+          "link": "https://www.digikala.com/brand/realme/"
+        },
+        {
+          "id": 31,
+          "title": "سایفر",
+          "link": "https://www.digikala.com/search/category-mobile-phone/cypher/"
+        },
+        {
+          "id": 32,
+          "title": "تی سی اچ",
+          "link": "https://www.digikala.com/brand-landing/tch/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titlex": "گوشی بر اساس قیمت",
+      "link": "https://www.digikala.com/search/category-mobile-phone/",
+      "dropdown": [
+        {
+          "id": 33,
+          "title": "گوشی ارزان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/division-economic/"
+        },
+        {
+          "id": 34,
+          "title": "گوشی موبایل قسطی",
+          "link": "https://www.mydigipay.com/credit/mobile/"
+        },
+        {
+          "id": 35,
+          "title": "گوشی تا 2 میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/up-to-29000000/"
+        },
+        {
+          "id": 36,
+          "title": "گوشی تا 5 میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 36,
+          "title": "گوشی تا 7  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 37,
+          "title": "گوشی تا 10  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 38,
+          "title": "گوشی تا 12  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 39,
+          "title": "گوشی تا 15  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 40,
+          "title": "گوشی تا 20  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-155000000-up-to-209000000/"
+        },
+        {
+          "id": 41,
+          "title": "گوشی تا 25  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-155000000-up-to-209000000/"
+        },
+        {
+          "id": 42,
+          "title": "گوشی تا 30  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-155000000-up-to-209000000/"
+        },
+        {
+          "id": 43,
+          "title": "گوشی تا 40  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-355000000-up-to-409000000/"
+        },
+        {
+          "id": 44,
+          "title": "گوشی تا 50  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-355000000-up-to-409000000/"
+        },
+        {
+          "id": 45,
+          "title": "گوشی تا 50  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-400000000-up-to-509000000/"
+        },
+        {
+          "id": 46,
+          "title": "گوشی تا 70  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-500000000-up-to-709000000/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titlex": "گوشی بر اساس عملکرد",
+      "link": "https://www.digikala.com/landing/mobile_features/",
+      "dropdown": [
+        {
+          "id": 47,
+          "title": "گوشی گیمینگ",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 48,
+          "title": "گوشی 5 G",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 49,
+          "title": "گوشی دکمه ای",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 50,
+          "title": "گوشی ضد آب",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 51,
+          "title": "گوشی مناسب عکاسی",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 52,
+          "title": "گوشی میان رده",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 53,
+          "title": "گوشی دانش آموزی",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 54,
+          "title": "گوشی پرچمدار",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 55,
+          "title": "گوشی دوسیم کارت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titlex": "گوشی بر اساس حافظه داخلی",
+      "link": "https://www.digikala.com/landing/mobile_ram/",
+      "dropdown": [
+        {
+          "id": 56,
+          "title": "گوشی  64 گیگابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        },
+        {
+          "id": 57,
+          "title": "گوشی 128 گیگابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        },
+        {
+          "id": 58,
+          "title": "گوشی 256 گیگابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        },
+        {
+          "id": 59,
+          "title": "گوشی 512 گیگابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        },
+        {
+          "id": 60,
+          "title": "گوشی یک ترابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        }
+      ]
+    },
+
+    {
+      "id": 8,
+      "titlex": "رزولوشن عکس",
+      "link": "https://www.digikala.com/landing/mobile_camera/",
+      "dropdown": [
+        {
+          "id": 60,
+          "title": "گوشی با دوربین 48 مگاپیکسل",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/main-camera-resolution-50-megapixels/"
+        },
+        {
+          "id": 61,
+          "title": "گوشی با دوربین 50 مگاپیکسل",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/main-camera-resolution-50-megapixels/"
+        },
+        {
+          "id": 62,
+          "title": "گوشی با دوربین 64 مگاپیکسل",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/main-camera-resolution-50-megapixels/"
+        },
+        {
+          "id": 62,
+          "title": "گوشی با دوربین 108 مگاپیکسل",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/main-camera-resolution-50-megapixels/"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "titlex": "لوازم جانبی موبایل",
+      "link": "https://www.digikala.com/search/category-mobile-accessories/",
+      "dropdown": [
+        {
+          "id": 63,
+          "title": "شارژر گوشی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 64,
+          "title": "شارژر وایرلس",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 64,
+          "title": "شارژر تایپ سی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 65,
+          "title": "کابل شارژر تایپ سی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 66,
+          "title": "قاب گوشی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 67,
+          "title": "گلس گوشی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 68,
+          "title": "شارژر فندکی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 69,
+          "title": "هولدر گوشی موبایل",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 70,
+          "title": "کابل شارژ و مبدل",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 71,
+          "title": "پاور بانک",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 72,
+          "title": "پاوراستیشن",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 73,
+          "title": "مونوپاد",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 74,
+          "title": "کاور ایرپاد",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 75,
+          "title": "هولدر گردنی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 76,
+          "title": "فن خنک کننده گوشی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 77,
+          "title": "دسته بازی موبایل",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titlex": "قاب گوشی",
+      "link": "https://www.digikala.com/search/category-cell-phone-pouch-cover/product-list/?sort=7",
+      "dropdown": [
+        {
+          "id": 77,
+          "title": "قاب گوشی سامسونگ",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 78,
+          "title": "قاب گوشی اپل",
+          "link": "https://www.digikala.com/tags/iphone-cover/"
+        },
+        {
+          "id": 79,
+          "title": "قاب گوشی شیامی",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 80,
+          "title": "قاب گوشی ریلمی",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 81,
+          "title": "قاب گوشی پوکو",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 82,
+          "title": "قاب گوشی وکال",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titlex": "داغ ترین ها",
+      "link": "https://www.digikala.com/search/category-mobile-phone/product-list/?sort=7",
+      "dropdown": [
+        {
+          "id": 83,
+          "title": "آیفون 18",
+          "link": "https://www.digikala.com/tags/iphone-18/"
+        },
+        {
+          "id": 84,
+          "title": "گوشی اس 26",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 85,
+          "title": "آیفون 17",
+          "link": "https://www.digikala.com/tags/iphone-18/"
+        },
+        {
+          "id": 86,
+          "title": "گوشس اس 25 سامسونگ",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 87,
+          "title": "ردمی نوت 17",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 88,
+          "title": "ردمی نوت 15",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 89,
+          "title": "ردمی نوت 14 پرو",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 90,
+          "title": "ردمی نوتی 14 پرو پلاس",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 91,
+          "title": "گوشی سامسونگ سری S",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 92,
+          "title": "گوشی سامسونگ سری a",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 93,
+          "title": "گوشی سامسونگ سری m",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 94,
+          "title": "گلکسی A57",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        }
+      ]
+    }
+  ],
+  "laptop": [
+    {
+      "id": 1,
+      "titlex": "انتخاب لپ تاب",
+      "link": "https://www.digikala.com/landing/laptop/",
+      "dropdown": []
+    },
+    {
+      "id": 2,
+      "titlex": "لپ تاب ایسوس",
+      "link": "https://www.digikala.com/landing/laptop/",
+      "dropdown": [
+        {
+          "id": 19,
+          "title": "لپ تاب vivobook",
+          "link": "https://www.digikala.com/tags/asus-vivobook/"
+        },
+        {
+          "id": 20,
+          "title": "لپ تاب Zenbook",
+          "link": "https://www.digikala.com/tags/asus-zenbook/"
+        },
+        {
+          "id": 21,
+          "title": "لپ تاب TUF Gaming",
+          "link": "https://www.digikala.com/tags/asus-zenbook/"
+        },
+        {
+          "id": 22,
+          "title": "لپ تاب ROG",
+          "link": "https://www.digikala.com/tags/rog-laptops/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titlex": "لپ تاب لنوو",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/lenovo/",
+      "dropdown": [
+        {
+          "id": 23,
+          "title": "لپ تاب v 15",
+          "link": "https://www.digikala.com/tags/lenovo-v15/"
+        },
+        {
+          "id": 24,
+          "title": "لپ تاب ideapad1",
+          "link": "https://www.digikala.com/tags/lenovo-ideapad-1/"
+        },
+        {
+          "id": 25,
+          "title": "لپ تاب ideapad slim 3",
+          "link": "https://www.digikala.com/tags/lenovo-slim-3/"
+        },
+        {
+          "id": 26,
+          "title": "لپ تاب thinkpad",
+          "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+        },
+        {
+          "id": 27,
+          "title": "لپ تاب LOQ",
+          "link": "https://www.digikala.com/tags/loq-laptops/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titlex": "مک بوک",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/apple/",
+      "dropdown": [
+        {
+          "id": 28,
+          "title": "مک بوک نوو",
+          "link": "https://www.digikala.com/tags/macbook-neo/"
+        },
+        {
+          "id": 29,
+          "title": "مک بوک  ایر m3",
+          "link": "https://www.digikala.com/tags/macbook-air-m3/"
+        },
+        {
+          "id": 30,
+          "title": "مک بوک  ایر m4",
+          "link": "https://www.digikala.com/tags/macbook-air-m4/"
+        },
+        {
+          "id": 31,
+          "title": "مک بوک  ایر m5",
+          "link": "https://www.digikala.com/tags/macbook-air-m5/"
+        },
+        {
+          "id": 32,
+          "title": "مک بوک   پرو m3",
+          "link": "https://www.digikala.com/tags/macbook-pro-m4/"
+        },
+        {
+          "id": 34,
+          "title": "مک بوک   پرو m5",
+          "link": "https://www.digikala.com/tags/macbook-pro-m5/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titlex": "لپ تاب سرفیس",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/microsoft/",
+      "dropdown": [
+        {
+          "id": 35,
+          "title": "لپ تاب سرفیس 5",
+          "link": "https://www.digikala.com/tags/surface-laptop-5/"
+        },
+        {
+          "id": 36,
+          "title": "لپ تاب سرفیس 6",
+          "link": "https://www.digikala.com/tags/surface-laptop-6/"
+        },
+        {
+          "id": 37,
+          "title": "لپ تاب سرفیس 7",
+          "link": "https://www.digikala.com/tags/surface-laptop-7/"
+        },
+        {
+          "id": 38,
+          "title": "لپ تاب سرفیس استودیو 2",
+          "link": "https://www.digikala.com/tags/laptop-studio-2/https://www.digikala.com/tags/macbook-pro-m5/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titlex": "سایر برندهای لپ تاب",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/",
+      "dropdown": [
+        {
+          "id": 39,
+          "title": "لپ تاب hp",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/hp/"
+        },
+        {
+          "id": 40,
+          "title": "لپ تاب دل",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/dell/"
+        },
+        {
+          "id": 41,
+          "title": "لپ تاب ایسر",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/acer/"
+        },
+        {
+          "id": 42,
+          "title": "لپ تاب msi",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/msi/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titlex": "بر اساس برند پردازنده",
+      "link": "https://www.digikala.com/landing/laptop-by-cpu/",
+      "dropdown": [
+        {
+          "id": 43,
+          "title": "لپ تاب با پردازنده intel",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-manufacturer-intel/"
+        },
+        {
+          "id": 44,
+          "title": "لپ تاب با پردازنده amd",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-manufacturer-amd/"
+        },
+        {
+          "id": 45,
+          "title": "لپ تاب با پردازنده snapdragon",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/msi/"
+        },
+        {
+          "id": 46,
+          "title": "لپ تاب با پردازنده celeron",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-series-celeron/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titlex": "بر اساس نسل پردازنده اینتل",
+      "link": "https://www.digikala.com/landing/laptop-by-cpu/",
+      "dropdown": [
+        {
+          "id": 47,
+          "title": "لپ تاب نسل 14",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-generation-intel-14-generation/"
+        },
+        {
+          "id": 48,
+          "title": "لپ تاب نسل 13",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-generation-intel-13-generation/"
+        },
+        {
+          "id": 49,
+          "title": "لپ تاب نسل 12",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-generation-intel-12-generation/"
+        }
+      ]
+    },
+
+    {
+      "id": 9,
+      "titlex": "بر اساس ظرفیت حافظه رم",
+      "link": "https://www.digikala.com/landing/laptop/",
+      "dropdown": [
+        {
+          "id": 50,
+          "title": "لپ تاب با رم 64",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        },
+        {
+          "id": 51,
+          "title": "لپ تاب با رم 32",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        },
+        {
+          "id": 52,
+          "title": "لپ تاب با رم 16",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        },
+        {
+          "id": 53,
+          "title": "لپ تاب با رم 12",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        },
+        {
+          "id": 54,
+          "title": "لپ تاب با رم 8",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titlex": "بر اساس نوع حافظه رم",
+      "link": "https://www.digikala.com/landing/laptop/",
+      "dropdown": [
+        {
+          "id": 54,
+          "title": "لپ تاب با رم DDRS",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/type-of-ram-memory-ddr5/"
+        },
+        {
+          "id": 55,
+          "title": "لپ تاب با رم DDR4",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/type-of-ram-memory-ddr4/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titlex": "لپ تاب گیمینگ",
+      "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game/",
+      "dropdown": [
+        {
+          "id": 56,
+          "title": "لپ تاب گیمینگ ایسوس",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-asus/"
+        },
+        {
+          "id": 57,
+          "title": "لپ تاب گیمینگ لنوو",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-lenovo/"
+        },
+        {
+          "id": 58,
+          "title": "لپ تاب گیمینگ acer",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-acer/"
+        },
+        {
+          "id": 59,
+          "title": "لپ تاب گیمینگ hp",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-hp/"
+        },
+        {
+          "id": 60,
+          "title": "لپ تاب گیمینگ msi",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-msi/"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "titlex": "بر اساس مدل کارت گرافیک",
+      "link": "https://www.digikala.com/landing/laptop-by-gpu/",
+      "dropdown": [
+        {
+          "id": 61,
+          "title": "لپ تاب rtx 2050",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 62,
+          "title": "لپ تاب rtx 3050",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 63,
+          "title": "لپ تاب rtx 4050",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 64,
+          "title": "لپ تاب rtx 4060",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 65,
+          "title": "لپ تاب rtx 4070",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050//"
+        },
+        {
+          "id": 66,
+          "title": "لپ تاب rtx 5050",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 67,
+          "title": "لپ تاب rtx 5060",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 68,
+          "title": "لپ تاب rtx 5070",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 69,
+          "title": "لپ تاب rtx 5080",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 70,
+          "title": "لپ تاب rtx 5090",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "titlex": "بر اساس ظرفیت کارت گرافیک",
+      "link": "https://www.digikala.com/landing/laptop-by-gpu/",
+      "dropdown": [
+        {
+          "id": 71,
+          "title": "لپ تاب با گرافیک 2",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 73,
+          "title": "لپ تاب با گرافیک 4",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 74,
+          "title": "لپ تاب با گرافیک 6",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 75,
+          "title": "لپ تاب با گرافیک 8",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 76,
+          "title": "لپ تاب با گرافیک 12",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 77,
+          "title": "لپ تاب با گرافیک 16",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "titlex": "بر اساس نرخ نوسازی صفحه نمایش",
+      "link": "https://www.digikala.com/landing/laptop-refreshrate/",
+      "dropdown": [
+        {
+          "id": 78,
+          "title": "لپ تاب 120 هرتز",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/refresh-rate-120-hz/"
+        },
+        {
+          "id": 79,
+          "title": "لپ تاب 144 هرتز",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/refresh-rate-144-hz/"
+        },
+        {
+          "id": 80,
+          "title": "لپ تاب 165 هرتز",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/refresh-rate-144-hz/"
+        },
+        {
+          "id": 81,
+          "title": "لپ تاب 240 هرتز",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/refresh-rate-144-hz/"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "titlex": "قیمت لپ تاب",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/",
+      "dropdown": [
+        {
+          "id": 82,
+          "title": "لپ تاب تا 70 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-655000000-up-to-709000000/"
+        },
+        {
+          "id": 83,
+          "title": "لپ تاب تا 80 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-755000000-up-to-809000000/"
+        },
+        {
+          "id": 84,
+          "title": "لپ تاب تا 90 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-855000000-up-to-909000000/"
+        },
+        {
+          "id": 85,
+          "title": "لپ تاب تا 100 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-955000000-up-to-1009000000/"
+        },
+        {
+          "id": 86,
+          "title": "لپ تاب تا 120 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-1020000000-up-to-1220000000/"
+        },
+        {
+          "id": 87,
+          "title": "لپ تاب تا 150 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-1350000000-up-to-1600000000/"
+        },
+        {
+          "id": 88,
+          "title": "لپ تاب تا 200 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-1650000000-up-to-2100000000/"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "titlex": "بر اساس کاربری",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/",
+      "dropdown": [
+        {
+          "id": 89,
+          "title": "لپ تاب دانشچویی",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/suitable-for-student-affairs/"
+        },
+        {
+          "id": 90,
+          "title": "لپ تاب گیمینگ",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game/"
+        },
+        {
+          "id": 91,
+          "title": "لپ تاب مالتی مدیا",
+          "link": "hhttps://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-multimedia-user/"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "titlex": "لوازم جانبی لپ تاب",
+      "link": "https://www.digikala.com/search/category-laptop-accessories/",
+      "dropdown": [
+        {
+          "id": 93,
+          "title": "کول پد",
+          "link": "https://www.digikala.com/search/category-stand-cooling-pad/"
+        },
+        {
+          "id": 94,
+          "title": "کیف لپ تاب",
+          "link": "https://www.digikala.com/search/category-laptop-bag/"
+        },
+        {
+          "id": 95,
+          "title": "شارژر لپ تاب",
+          "link": "https://www.digikala.com/search/category-laptop-charger/"
+        },
+        {
+          "id": 96,
+          "title": "ماوس",
+          "link": "https://www.digikala.com/search/category-mouse/"
+        },
+        {
+          "id": 97,
+          "title": "ماوس پد",
+          "link": "https://www.digikala.com/search/category-mouse-pad/"
+        },
+        {
+          "id": 98,
+          "title": "استیکر لپ تاب",
+          "link": "https://www.digikala.com/search/facet/category-laptop-other-accessories/laptop-other-accessories-types-sticker/"
+        },
+        {
+          "id": 99,
+          "title": "اسکین لپ تاب",
+          "link": "https://www.digikala.com/tags/laptop-skins/"
+        }
+      ]
+    }
+  ],
+  "digital": [
+    {
+      "id": 1,
+      "titlex": "کنسول بازی",
+      "link": "https://www.digikala.com/search/category-game-console/",
+      "dropdown": [
+        {
+          "id": 30,
+          "title": "PS5",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony/"
+        },
+        {
+          "id": 31,
+          "title": "PS5 Slim",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony/"
+        },
+        {
+          "id": 32,
+          "title": "PS5 Pro",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony//"
+        },
+        {
+          "id": 33,
+          "title": "PS4",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony/"
+        },
+        {
+          "id": 34,
+          "title": "Xbox",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/microsoft/"
+        },
+        {
+          "id": 35,
+          "title": "Gamestick",
+          "link": "https://www.digikala.com/tags/gamestick/"
+        },
+        {
+          "id": 36,
+          "title": "Nintendo",
+          "link": "https://www.digikala.com/brand/nintendo/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titlex": "گیمینگ",
+      "link": "https://www.digikala.com/landing/gaming/",
+      "dropdown": [
+        {
+          "id": 37,
+          "title": "ست گیمینگ",
+          "link": "https://www.digikala.com/tags/gaming-set/"
+        },
+        {
+          "id": 38,
+          "title": "دسته بازی",
+          "link": "https://www.digikala.com/search/category-gamepad/"
+        },
+        {
+          "id": 39,
+          "title": "بازی PS5",
+          "link": "https://www.digikala.com/search/category-gamepad/"
+        },
+        {
+          "id": 40,
+          "title": "بازی PS4",
+          "link": "https://www.digikala.com/search/category-gamepad/"
+        },
+        {
+          "id": 41,
+          "title": "بازی ایکس باکس 360",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony/"
+        },
+        {
+          "id": 42,
+          "title": "بازی PC",
+          "link": "https://www.digikala.com/search/category-pc-game/"
+        },
+        {
+          "id": 43,
+          "title": "دیسک های بازی",
+          "link": "https://www.digikala.com/search/category-pc-game/"
+        },
+        {
+          "id": 44,
+          "title": "فرمان بازی",
+          "link": "https://www.digikala.com/tags/racing-wheel/"
+        },
+        {
+          "id": 45,
+          "title": "صندلی گیمینگ",
+          "link": "https://www.digikala.com/tags/gaming-chair/"
+        },
+        {
+          "id": 46,
+          "title": "گیفت کارت",
+          "link": "https://www.digikala.com/search/category-gift-card/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titlex": "تبلت",
+      "link": "https://www.digikala.com/search/category-tablet/",
+      "dropdown": [
+        {
+          "id": 47,
+          "title": "تبلت سامسونگ",
+          "link": "https://www.digikala.com/search/category-tablet/samsung/"
+        },
+        {
+          "id": 48,
+          "title": "تبلت شیایومی",
+          "link": "https://www.digikala.com/search/category-tablet/xiaomi/"
+        },
+        {
+          "id": 49,
+          "title": "تبلت ویندوزی",
+          "link": "https://www.digikala.com/search/facet/category-tablet/operating-system-windows/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titlex": "سرفیس",
+      "link": "https://www.digikala.com/search/category-tablet/microsoft/",
+      "dropdown": [
+        {
+          "id": 50,
+          "title": "سرفیس پرو 8",
+          "link": "https://www.digikala.com/tags/surface-pro-8/"
+        },
+        {
+          "id": 51,
+          "title": "سرفیس پرو 9",
+          "link": "https://www.digikala.com/tags/surface-pro-9/"
+        },
+        {
+          "id": 52,
+          "title": "سرفیس پرو 10",
+          "link": "https://www.digikala.com/tags/surface-pro-9/"
+        },
+        {
+          "id": 53,
+          "title": "سرفیس پرو 11",
+          "link": "https://www.digikala.com/tags/surface-pro-9/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titlex": "ایپد",
+      "link": "https://www.digikala.com/search/category-tablet/apple/",
+      "dropdown": [
+        {
+          "id": 54,
+          "title": "ایپد ایر",
+          "link": "https://www.digikala.com/tags/ipad-air/"
+        },
+        {
+          "id": 55,
+          "title": "ایپد پرو",
+          "link": "https://www.digikala.com/tags/ipad-pro/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titlex": "کامپیوتر",
+      "link": "https://www.digikala.com/search/category-computer-parts/",
+      "dropdown": [
+        {
+          "id": 56,
+          "title": "all in one",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 57,
+          "title": "کامپیوتر کامل",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 58,
+          "title": "کامپیوتر گیمینگ",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 59,
+          "title": "mini pc",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 60,
+          "title": "قلم نوری",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 61,
+          "title": "رم ریدر",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 62,
+          "title": "ماوس پد",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titlex": "انتخاب مانیتور",
+      "link": "https://www.digikala.com/landing/monitors/",
+      "dropdown": [
+        {
+          "id": 63,
+          "title": "مانیتور OLED",
+          "link": "https://www.digikala.com/search/facet/category-monitor/panel-type-oled/"
+        },
+        {
+          "id": 64,
+          "title": "قیمت مانیتور",
+          "link": "https://www.digikala.com/search/category-monitor/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titlex": "اسپیکر",
+      "link": "https://www.digikala.com/search/category-speaker/",
+      "dropdown": [
+        {
+          "id": 65,
+          "title": "اسپیکر بلوتوثی",
+          "link": "https://www.digikala.com/search/category-speaker/"
+        },
+        {
+          "id": 66,
+          "title": "اسپیکر JBL",
+          "link": "https://www.digikala.com/search/category-speaker/jbl/"
+        },
+        {
+          "id": 67,
+          "title": "اسپیکرهارمن کاردن",
+          "link": "https://www.digikala.com/brand/harman-kardon/"
+        },
+        {
+          "id": 68,
+          "title": "اسپیکر سونی",
+          "link": "https://www.digikala.com/search/category-speaker/sony/"
+        },
+        {
+          "id": 69,
+          "title": "اسپیکر تسکو",
+          "link": "https://www.digikala.com/search/category-speaker/tsco/"
+        },
+        {
+          "id": 70,
+          "title": "اسپیکر مکسیدر",
+          "link": "https://www.digikala.com/search/category-speaker/maxeeder/"
+        },
+        {
+          "id": 71,
+          "title": "اسپیکر میکرولب",
+          "link": "https://www.digikala.com/search/category-speaker/microlab/"
+        },
+        {
+          "id": 72,
+          "title": "پارتی باکس",
+          "link": "https://www.digikala.com/tags/partybox-speaker/?sort=4"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titlex": "هدفون",
+      "link": "https://www.digikala.com/search/category-headphone/",
+      "dropdown": [
+        {
+          "id": 73,
+          "title": "هدفون بی سیم",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 74,
+          "title": "هدفون گیمینگ",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 75,
+          "title": "هدفون انکر",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 76,
+          "title": "هدفون اپل(ایرپاد)",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 77,
+          "title": "هدفون بیتس",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 78,
+          "title": "هدفون سونی",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 79,
+          "title": "هدفون سامسونگ",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 80,
+          "title": "هدفون شیایومی",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 81,
+          "title": "هدفون جی بی ال",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 82,
+          "title": "هدفون ریزر",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titlex": "هدست",
+      "link": "https://www.digikala.com/search/category-headphone/?attribute_9651%5B0%5D=49183",
+      "dropdown": []
+    },
+    {
+      "id": 12,
+      "titlex": "ساعت ومچ بند هوشمند",
+      "link": "https://www.digikala.com/search/category-wearable-gadget/",
+      "dropdown": [
+        {
+          "id": 83,
+          "title": "ساعت هوشمند سامسونگ",
+          "link": "https://www.digikala.com/search/category-smart-watch/samsung/"
+        },
+        {
+          "id": 84,
+          "title": "ساعت هوشمند شیایومی",
+          "link": "https://www.digikala.com/search/category-smart-watch/xiaomi/"
+        },
+        {
+          "id": 85,
+          "title": "ساعت هوشمند گارمین",
+          "link": "https://www.digikala.com/search/category-smart-watch/garmin/"
+        },
+        {
+          "id": 86,
+          "title": "بند ساعت هوشمند",
+          "link": "https://www.digikala.com/search/category-watch-band/"
+        },
+        {
+          "id": 87,
+          "title": " لوازم جانبی ساعت هوشمند",
+          "link": "https://www.digikala.com/search/category-watch-accessorie/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "titlex": "اپل واچ",
+      "link": "https://www.digikala.com/search/category-smart-watch/apple/",
+      "dropdown": [
+        {
+          "id": 88,
+          "title": " اپل واچ اولترا 3",
+          "link": "https://www.digikala.com/tags/apple-watch-ultra-3/"
+        },
+        {
+          "id": 89,
+          "title": " اپل واچ اولترا 2",
+          "link": "https://www.digikala.com/tags/apple-watch-ultra-2/"
+        },
+        {
+          "id": 90,
+          "title": " اپل واچ 11",
+          "link": "https://www.digikala.com/tags/apple-watch-11/"
+        },
+        {
+          "id": 91,
+          "title": " اپل واچ 10",
+          "link": "https://www.digikala.com/tags/apple-watch-ultra-2/"
+        },
+        {
+          "id": 92,
+          "title": " اپل واچ SE",
+          "link": "https://www.digikala.com/tags/apple-watch-ultra-2/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "titlex": "انتخاب پاور بانک ",
+      "link": "https://www.digikala.com/landing/powerbank/",
+      "dropdown": [
+        {
+          "id": 93,
+          "title": "پاور بانک شیایومی",
+          "link": "https://www.digikala.com/search/category-power-bank/xiaomi/"
+        },
+        {
+          "id": 94,
+          "title": "پاور بانک انکر",
+          "link": "https://www.digikala.com/search/category-power-bank/anker/"
+        },
+        {
+          "id": 95,
+          "title": "پاور بانک اپل",
+          "link": "https://www.digikala.com/search/category-power-bank/apple/"
+        },
+        {
+          "id": 96,
+          "title": "پاور بانک سامسونگ",
+          "link": "https://www.digikala.com/search/category-power-bank/samsung/"
+        },
+        {
+          "id": 97,
+          "title": "پاور بانک انرجایز",
+          "link": "https://www.digikala.com/search/category-power-bank/energizer/"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "titlex": "دوربین",
+      "link": "https://www.digikala.com/search/category-digital-camera/",
+      "dropdown": [
+        {
+          "id": 98,
+          "title": "دوربین فیلم برداری",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 99,
+          "title": "دوربین سونی",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 100,
+          "title": "دوربین چاپ سریع",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 101,
+          "title": "دوربین کامپکت",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 102,
+          "title": "دوربین dslr",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 103,
+          "title": "رینگ لایت",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 104,
+          "title": "پایه دوربین",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 105,
+          "title": "لنز دوربین",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 106,
+          "title": "کارت حافظه",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 107,
+          "title": "گیمبال",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "titlex": "تجهیزات ذخیره سازی اطلاعات",
+      "link": "https://www.digikala.com/search/category-data-storage/",
+      "dropdown": [
+        {
+          "id": 109,
+          "title": "هارد ssd",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        },
+        {
+          "id": 110,
+          "title": "هارد اینترنال",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        },
+        {
+          "id": 111,
+          "title": "هارد اکسترنال",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        },
+        {
+          "id": 112,
+          "title": "هارد اکسترنال ssd",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        },
+        {
+          "id": 113,
+          "title": "باکس هارد",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "titlex": "فلش",
+      "link": "https://www.digikala.com/search/category-usb-flash-memory/",
+      "dropdown": [
+        {
+          "id": 114,
+          "title": "فلش 256 گیگ",
+          "link": "https://www.digikala.com/search/facet/category-usb-flash-memory/capacity-256-gb-capacity-256-gb/"
+        },
+        {
+          "id": 115,
+          "title": "فلش 128 گیگ",
+          "link": "https://www.digikala.com/search/category-usb-flash-memory/"
+        },
+        {
+          "id": 116,
+          "title": "فلش 64 گیگ",
+          "link": "https://www.digikala.com/search/category-usb-flash-memory/"
+        },
+        {
+          "id": 117,
+          "title": "فلش 32 گیگ",
+          "link": "https://www.digikala.com/search/category-usb-flash-memory/"
+        },
+        {
+          "id": 118,
+          "title": "فلش 16",
+          "link": "https://www.digikala.com/search/category-usb-flash-memory/"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "titlex": "باتری",
+      "link": "https://www.digikala.com/search/category-battery-charger-and-accesories/",
+      "dropdown": [
+        {
+          "id": 119,
+          "title": "باتری لیتیومی",
+          "link": "https://www.digikala.com/search/category-camera-li-ion-battery/"
+        },
+        {
+          "id": 120,
+          "title": "باتری قلمی",
+          "link": "https://www.digikala.com/search/category-standard-batteries/"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "titlex": "پرینتر",
+      "link": "https://www.digikala.com/search/category-printer/",
+      "dropdown": [
+        {
+          "id": 121,
+          "title": "پرینتر سه بعدی",
+          "link": "https://www.digikala.com/search/category-printer/"
+        },
+        {
+          "id": 122,
+          "title": "پرینتر حرارتی",
+          "link": "https://www.digikala.com/search/category-printer/"
+        },
+        {
+          "id": 123,
+          "title": "پرینتر رنگی",
+          "link": "https://www.digikala.com/search/category-printer/"
+        },
+        {
+          "id": 124,
+          "title": "پرینترلیبل زن",
+          "link": "https://www.digikala.com/search/category-printer/"
+        },
+        {
+          "id": 125,
+          "title": "پرینتراچ پی",
+          "link": "https://www.digikala.com/search/category-printer/"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "titlex": "ماشین های اداری",
+      "link": "https://www.digikala.com/search/category-office-machines/",
+      "dropdown": [
+        {
+          "id": 126,
+          "title": "کابل پرینتر",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 127,
+          "title": "کارتیج",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 128,
+          "title": "اسکنر",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 129,
+          "title": "تلفن",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 130,
+          "title": "تلفن ویپ",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 131,
+          "title": "بارکد خوان",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "titlex": "تجهیزات شبکه و ارتباطات",
+      "link": "https://www.digikala.com/search/category-network/",
+      "dropdown": [
+        {
+          "id": 132,
+          "title": "هاب USB",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 133,
+          "title": "سوییچ",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 134,
+          "title": "هاب سوییچ",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 135,
+          "title": "تجهیزات ویدیویی",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 136,
+          "title": "کارت شبکه",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 137,
+          "title": "کامپیوتر سرور",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 138,
+          "title": "رک شبکه و سرور",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 139,
+          "title": "پچ اپل",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 140,
+          "title": "پرینت سرور",
+          "link": "https://www.digikala.com/search/category-network/"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "titlex": "مودم",
+      "link": "https://www.digikala.com/search/category-game-console/",
+      "dropdown": [
+        {
+          "id": 141,
+          "title": "مودم جیبی",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        },
+        {
+          "id": 142,
+          "title": "مودم ایرانسلی",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 143,
+          "title": "مودم همراه اول",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        },
+        {
+          "id": 144,
+          "title": "توسعه دهنده محدوده بی سیم",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        },
+        {
+          "id": 145,
+          "title": "روتر و اکسس پونت",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        },
+        {
+          "id": 146,
+          "title": "مودم فیبر نوری",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "titlex": "تجهیزات امنیتی و نطارتی",
+      "link": "https://www.digikala.com/search/category-security-and-surveillance-equipment/",
+      "dropdown": [
+        {
+          "id": 147,
+          "title": "دوربین مدار بسته",
+          "link": "https://www.digikala.com/search/category-security-and-surveillance-equipment/"
+        },
+        {
+          "id": 148,
+          "title": "پایه دوربین مدار بسته",
+          "link": "https://www.digikala.com/search/category-security-and-surveillance-equipment/"
+        },
+        {
+          "id": 149,
+          "title": "ماکت دوربین مدار بسته",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "titlex": "قطعات کامپیوتر",
+      "link": "https://www.digikala.com/search/category-computer-devices/",
+      "dropdown": [
+        {
+          "id": 150,
+          "title": "پردازنده (cpu)",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 151,
+          "title": "کارت گرافیک",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 152,
+          "title": "مادر بورد",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 153,
+          "title": "رم کامپیوتر",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 154,
+          "title": "کیس کامپیوتر",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 155,
+          "title": "دانگل بلوتوث",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 156,
+          "title": "خمیر سیلیکون",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "titlex": "کیبورد",
+      "link": "https://www.digikala.com/search/category-keyboard/",
+      "dropdown": [
+        {
+          "id": 157,
+          "title": "کیبورد گیمینگ",
+          "link": "https://www.digikala.com/search/category-keyboard/"
+        },
+        {
+          "id": 158,
+          "title": "کیبورد بی سیم",
+          "link": "https://www.digikala.com/search/category-keyboard/"
+        },
+        {
+          "id": 159,
+          "title": "کیبورد مکانیکال",
+          "link": "https://www.digikala.com/search/category-keyboard/"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "titlex": "ماوس",
+      "link": "https://www.digikala.com/search/category-mouse/",
+      "dropdown": [
+        {
+          "id": 160,
+          "title": "ماوس گیمینگ",
+          "link": "https://www.digikala.com/search/category-mouse/"
+        },
+        {
+          "id": 161,
+          "title": "ماوس بی سیم",
+          "link": "https://www.digikala.com/search/category-mouse/"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "titlex": "خانه هوشمند",
+      "link": "https://www.digikala.com/tags/smart-home/?sort=7",
+      "dropdown": [
+        {
+          "id": 162,
+          "title": "نور و روشنایی هوشمند",
+          "link": "https://www.digikala.com/tags/iot-home-lighting/"
+        },
+        {
+          "id": 162,
+          "title": "کلید و پریز هوشمند",
+          "link": "https://www.digikala.com/tags/iot-plugs-outlets/"
+        },
+        {
+          "id": 162,
+          "title": "سنسور هوشمند",
+          "link": "https://www.digikala.com/tags/smart-home/?sort=7"
+        },
+        {
+          "id": 162,
+          "title": "هاب  و دستیار صوتی هوشمند",
+          "link": "https://www.digikala.com/tags/iot-assistant/"
+        },
+        {
+          "id": 162,
+          "title": "جارو هوشمند(رباتیک)",
+          "link": "https://www.digikala.com/tags/smart-home/?sort=7"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "titlex": "برند های برتر",
+      "link": "https://www.digikala.com/search/electronic-devices/",
+      "dropdown": [
+        {
+          "id": 163,
+          "title": "شیایومی",
+          "link": "https://www.digikala.com/brand/xiaomi/"
+        },
+        {
+          "id": 165,
+          "title": "سامسونگ",
+          "link": "https://www.digikala.com/brand/xiaomi/"
+        },
+        {
+          "id": 166,
+          "title": "اپل",
+          "link": "https://www.digikala.com/landing/apple-shop/"
+        },
+        {
+          "id": 167,
+          "title": "هوآووی",
+          "link": "https://www.digikala.com/search/category-mobile-phone/huawei/"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "titlex": "داغ ترین ها",
+      "link": "https://www.digikala.com/search/electronic-devices/?sort=7",
+      "dropdown": [
+        {
+          "id": 167,
+          "title": "FC27 PS5",
+          "link": "https://www.digikala.com/product/dkp-22576031/%D8%A8%D8%A7%D8%B2%DB%8C-ea-sports-fc-27-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-ps5/"
+        },
+        {
+          "id": 168,
+          "title": "هدفون نانتینگ 1",
+          "link": "https://www.digikala.com/product/dkp-20259522/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D9%86%D8%A7%D8%AA%DB%8C%D9%86%DA%AF-%D9%85%D8%AF%D9%84-headphone-1/"
+        },
+        {
+          "id": 169,
+          "title": "نینتندو",
+          "link": "https://www.digikala.com/product/dkp-20259522/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D9%86%D8%A7%D8%AA%DB%8C%D9%86%DA%AF-%D9%85%D8%AF%D9%84-headphone-1/"
+        },
+        {
+          "id": 170,
+          "title": "قاب آیپد",
+          "link": "https://www.digikala.com/tags/ipad-cover/"
+        }
+      ]
+    }
+  ],
+  "lvazem": [
+    {
+      "id": 1,
+      "titlex": "جهیزیه",
+      "link": "https://www.digikala.com/landing/dowry/",
+      "dropdown": []
+    },
+    {
+      "id": 2,
+      "titlex": "تهویه,سرمایش و گرمایش",
+      "link": "https://www.digikala.com/search/category-airtreatment/",
+      "dropdown": [
+        {
+          "id": 19,
+          "title": "هیتروبخاری برقی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 20,
+          "title": "شوفاژ برقی",
+          "link": "https://www.digikala.com/search/category-heater/"
+        },
+        {
+          "id": 21,
+          "title": "بخاری نفتی",
+          "link": "https://www.digikala.com/search/facet/category-gas-heater/fuel-type-kerosene/"
+        },
+        {
+          "id": 22,
+          "title": "رادیاتور",
+          "link": "https://www.digikala.com/search/category-ts-radiator/"
+        },
+        {
+          "id": 23,
+          "title": "تصفیه کننده هوا",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 24,
+          "title": "کولر سلولزی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 25,
+          "title": "کولر گازی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 26,
+          "title": "کولرآبی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 27,
+          "title": "پنکه",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 28,
+          "title": "پنکه شارژی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 29,
+          "title": "پکیج دیواری",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 30,
+          "title": "آبگرمکن",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 31,
+          "title": "بخاری گازی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titlex": "ماشین لباسشویی",
+      "link": "https://www.digikala.com/search/category-washing-machines/",
+      "dropdown": [
+        {
+          "id": 32,
+          "title": "ماشین لباسشویی ال جی",
+          "link": "https://www.digikala.com/search/category-washing-machines/lg/"
+        },
+        {
+          "id": 33,
+          "title": "ماشین لباسشویی دوو",
+          "link": "https://www.digikala.com/search/category-washing-machines/daewoo/"
+        },
+        {
+          "id": 34,
+          "title": "ماشین لباسشویی ایکس ویژن",
+          "link": "https://www.digikala.com/search/category-washing-machines/x-vision/"
+        },
+        {
+          "id": 35,
+          "title": "ماشین لباسشویی پاکشوما",
+          "link": "https://www.digikala.com/search/category-washing-machines/pakshoma/"
+        },
+        {
+          "id": 36,
+          "title": "ماشین لباسشویی اسنوا",
+          "link": "https://www.digikala.com/search/category-washing-machines/snowa/"
+        },
+        {
+          "id": 37,
+          "title": "مینی واش",
+          "link": "https://www.digikala.com/search/category-diaper-cleaner/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titlex": "جارو برقی",
+      "link": "https://www.digikala.com/search/category-vaccum-cleaner/",
+      "dropdown": [
+        {
+          "id": 38,
+          "title": "جارو رباتیک",
+          "link": "https://www.digikala.com/search/category-vaccum-cleaner/"
+        },
+        {
+          "id": 40,
+          "title": "جارو شارژی",
+          "link": "https://www.digikala.com/search/category-vaccum-cleaner/"
+        },
+        {
+          "id": 41,
+          "title": "لوازم جانبی جارو برقی و بخارشور",
+          "link": "https://www.digikala.com/search/category-vaccum-cleaner/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titlex": "ماشین ظرفشویی",
+      "link": "https://www.digikala.com/search/category-dishwasher/",
+      "dropdown": [
+        {
+          "id": 42,
+          "title": "ماشین ظرفشویی بوش",
+          "link": "https://www.digikala.com/search/category-dishwasher/bosch/"
+        },
+        {
+          "id": 43,
+          "title": "ماشین ظرفشویی ال جی",
+          "link": "https://www.digikala.com/search/category-dishwasher/bosch/"
+        },
+        {
+          "id": 44,
+          "title": "ماشین ظرفشویی دوو",
+          "link": "https://www.digikala.com/search/category-dishwasher/bosch/"
+        },
+        {
+          "id": 45,
+          "title": "ماشین ظرفشویی پاکشوما",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 46,
+          "title": "ماشین ظرفشویی ایکس ویژن",
+          "link": "https://www.digikala.com/search/category-dishwasher/bosch/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titlex": "صوتی و تصویری",
+      "link": "https://www.digikala.com/search/category-video-audio-entertainment/",
+      "dropdown": [
+        {
+          "id": 47,
+          "title": "رادیو",
+          "link": "https://www.digikala.com/search/category-radio/"
+        },
+        {
+          "id": 48,
+          "title": "ساندبار",
+          "link": "https://www.digikala.com/search/category-soundbar/"
+        },
+        {
+          "id": 49,
+          "title": "ویدیوپروژکتور",
+          "link": "https://www.digikala.com/search/category-data-video-projector/"
+        },
+        {
+          "id": 50,
+          "title": "اندروید باکس",
+          "link": "https://www.digikala.com/search/category-android-box/"
+        },
+        {
+          "id": 51,
+          "title": "پخش کننده خانگی",
+          "link": "https://www.digikala.com/search/category-android-box/"
+        },
+        {
+          "id": 52,
+          "title": "لوازم جانبی صوتی و تصویری",
+          "link": "https://www.digikala.com/search/category-android-box/"
+        },
+        {
+          "id": 53,
+          "title": "ریموت کنترل",
+          "link": "https://www.digikala.com/search/category-android-box/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titlex": "یخچال فریزر",
+      "link": "https://www.digikala.com/search/category-refrigerator-freezer/",
+      "dropdown": [
+        {
+          "id": 54,
+          "title": "یخچال فریزر ساید بای ساید",
+          "link": "https://www.digikala.com/search/facet/category-refrigerator-freezer/refrigerator-freezer-types-side-by-side/"
+        },
+        {
+          "id": 55,
+          "title": "یخچال فریزر دوقلو",
+          "link": "https://www.digikala.com/search/facet/category-refrigerator-freezer/refrigerator-freezer-types-side-by-side/"
+        },
+        {
+          "id": 56,
+          "title": "یخچال فریزر هتلی",
+          "link": "https://www.digikala.com/search/facet/category-refrigerator-freezer/refrigerator-freezer-types-side-by-side/"
+        },
+        {
+          "id": 57,
+          "title": "یخچال فریزرکمبی",
+          "link": "https://www.digikala.com/search/facet/category-refrigerator-freezer/refrigerator-freezer-types-side-by-side/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titlex": "تلویزیون",
+      "link": "https://www.digikala.com/search/category-tv2/",
+      "dropdown": [
+        {
+          "id": 58,
+          "title": "تلویزیون سونی",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        },
+        {
+          "id": 59,
+          "title": "تلویزیون هایسنس",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        },
+        {
+          "id": 60,
+          "title": "تلویزیون جی پلاس",
+          "link": "https://www.digikala.com/search/category-tv2/dowry/"
+        },
+        {
+          "id": 61,
+          "title": "تلویزیون ایکس ویژن",
+          "link": "https://www.digikala.com/search/category-tv2/dowry/"
+        },
+        {
+          "id": 62,
+          "title": "تلویزیون اندروید",
+          "link": "https://www.digikala.com/search/category-tv2/dowry/"
+        },
+        {
+          "id": 63,
+          "title": "تلویزیون k4",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        },
+        {
+          "id": 64,
+          "title": "تلویزیون گیمینگ",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        },
+        {
+          "id": 65,
+          "title": "تلویزیون OLED",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "titlex": " تلویزیون بر اساس سایز",
+      "link": "https://www.digikala.com/landing/dowry/",
+      "dropdown": [
+        {
+          "id": 65,
+          "title": "تلویزیون 85 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-85-inch/"
+        },
+        {
+          "id": 66,
+          "title": "تلویزیون 75 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-75-inch/"
+        },
+        {
+          "id": 67,
+          "title": "تلویزیون 70 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-70-inch/"
+        },
+        {
+          "id": 68,
+          "title": "تلویزیون 65 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-65-inch/"
+        },
+        {
+          "id": 69,
+          "title": "تلویزیون 60 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-60-inch/"
+        },
+        {
+          "id": 70,
+          "title": "تلویزیون 55 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-55-inch/"
+        },
+        {
+          "id": 71,
+          "title": "تلویزیون 50 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-50-inch/"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titlex": " لوازم پخت وپز",
+      "link": "https://www.digikala.com/search/category-cooking/",
+      "dropdown": [
+        {
+          "id": 72,
+          "title": "تخم مرغ پز",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 73,
+          "title": "سرخ کن بدون روغن(air fryer)",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 74,
+          "title": "مایکروویو",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 75,
+          "title": "اجاق گاز",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 76,
+          "title": "پلوپز",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 77,
+          "title": "ساندویچ ساز و وافل ساز",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 78,
+          "title": "آون توستر",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 79,
+          "title": "گریل و باربیکیو",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 80,
+          "title": "توستر",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titlex": " اتو",
+      "link": "https://www.digikala.com/search/category-iron/",
+      "dropdown": [
+        {
+          "id": 81,
+          "title": "اتو پرس",
+          "link": "https://www.digikala.com/search/category-iron/"
+        },
+        {
+          "id": 82,
+          "title": "اتو ایستاده",
+          "link": "https://www.digikala.com/search/category-iron/"
+        },
+        {
+          "id": 83,
+          "title": "اتو بخار",
+          "link": "https://www.digikala.com/search/category-iron/"
+        },
+        {
+          "id": 84,
+          "title": "بخارگر",
+          "link": "https://www.digikala.com/search/category-iron/"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "titlex": " نوشیدنی ساز",
+      "link": "https://www.digikala.com/search/category-drink-maker/",
+      "dropdown": [
+        {
+          "id": 85,
+          "title": "قهوه ساز",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 86,
+          "title": "اسپرسو ساز",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 87,
+          "title": "چای ساز",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 88,
+          "title": "کتری برقی",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 89,
+          "title": "سماور برقی",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 90,
+          "title": "آبسرد کن",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 91,
+          "title": "آبمیوه گیری",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 92,
+          "title": "آب مرکبات گیر",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 93,
+          "title": "آسیاب قهوه",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "titlex": " چرخ خیاطی",
+      "link": "https://www.digikala.com/search/category-sewing-machine/",
+      "dropdown": [
+        {
+          "id": 94,
+          "title": "چرخ خیاطی صنعتی",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 95,
+          "title": "چرخ خیاطی خانگی",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 96,
+          "title": "چرخ خیاطی ژانومه",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 97,
+          "title": "چرخ خیاطی کاچیان",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "titlex": " خردکن وغذاساز",
+      "link": "https://www.digikala.com/landing/dowry/",
+      "dropdown": [
+        {
+          "id": 98,
+          "title": "گوشت کوب برقی",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 99,
+          "title": "غذاساز",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 100,
+          "title": "همزن",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 101,
+          "title": "مخلوط کن",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 102,
+          "title": "چرخ گوشت",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 103,
+          "title": "خرد کن",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 104,
+          "title": "آسیاب",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "titlex": " بخارشو",
+      "link": "https://www.digikala.com/search/category-steam-cleaner/",
+      "dropdown": []
+    },
+    {
+      "id": 16,
+      "titlex": " تصفیه آب",
+      "link": "https://www.digikala.com/search/category-water-filters/",
+      "dropdown": [
+        {
+          "id": 105,
+          "title": "فیلتر تصویه آب",
+          "link": "https://www.digikala.com/product-list/plp_126906580/?sort=7"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "titlex": "لوازم توکار",
+      "link": "https://www.digikala.com/search/category-built-in-appliances/",
+      "dropdown": [
+        {
+          "id": 106,
+          "title": "فر",
+          "link": "https://www.digikala.com/search/category-built-in-appliances/"
+        },
+        {
+          "id": 107,
+          "title": "هود",
+          "link": "https://www.digikala.com/search/category-built-in-appliances/"
+        },
+        {
+          "id": 108,
+          "title": "گاز صفحه ای",
+          "link": "https://www.digikala.com/search/category-built-in-appliances/"
+        },
+        {
+          "id": 109,
+          "title": "سینک ظرفشویی",
+          "link": "https://www.digikala.com/search/category-built-in-appliances/"
+        }
+      ]
+    }
+  ],
+  "auto": [
+    {
+      "id": 1,
+      "link": "https://dkstatics-public.digikala.com/digikala-adservice-banners/c23b6d93d10ad9aee5c5290866b9f9dd29917a13_1794132607.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "category": "monitor",
+      "price": 20000000
+    },
+    {
+      "id": 2,
+      "link": "https://dkstatics-public.digikala.com/digikala-adservice-banners/1c32dc80966acf2158585c609b08ebbfc77111fb_1794650828.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "category": "mobile",
+      "price": 15000000
+    },
+    {
+      "id": 3,
+      "link": "https://dkstatics-public.digikala.com/digikala-adservice-banners/82317ccfdf3aea190b0657f5d52c3ff540aaf147_1794867820.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "category": "gift-cart",
+      "price": 30000000
+    }
+  ],
+  "shegheft": [
+    {
+      "id": 1,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/cd9d0f06041474cccf33f97e1f6a6b32f787cc7a_1620466242.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "description": "قرص کروم 200 آپوویتال",
+      "discount": "90%",
+      "oldprice": "385,000",
+      "realprice": "38,500"
+    },
+    {
+      "id": 2,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/13aa6761650a29751773016093db228d192fbc32_1747054700.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "description": "ویال کروم 200 گرم",
+      "discount": "85%",
+      "oldprice": "154,400",
+      "realprice": "23,340"
+    },
+    {
+      "id": 3,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/53d0a496a157baaa4ff9c75dfdc8e6e0124bc9ed_1695380100.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "description": "اکتان بوستر کانادا",
+      "discount": "82%",
+      "oldprice": "3,337,900",
+      "realprice": "597,760"
+    },
+    {
+      "id": 4,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/947f8dc8be9d84d53c56582fef7e64fa7c1323f1_1786696299.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "description": "ژل آبرسان تیلسیم",
+      "discount": "80%",
+      "oldprice": "1,699,000",
+      "realprice": "339,000"
+    },
+    {
+      "id": 5,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d3c82fd697c9acd4fbaf9db82f513c1b6c156ed9_1793607955.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "description": "چراغ اضطراری مدل FA",
+      "discount": "80%",
+      "oldprice": "14,000,000",
+      "realprice": "2,800,000"
+    },
+    {
+      "id": 6,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/398af75ebc98199704c3c3506ba04a107b83a29f_1794759350.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "description": "فریم عینک طبی زنانه ",
+      "discount": "80%",
+      "oldprice": "12,000,000",
+      "realprice": "2,400,000"
+    },
+    {
+      "id": 7,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ce3d5b34be2bddc327ee2d51074fa05059a04a56_1742387807.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "description": "قرص جوشان ال آرژنین",
+      "discount": "80%",
+      "oldprice": "264,000",
+      "realprice": "55,000"
+    },
+    {
+      "id": 8,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69830683458191b6a59c938a8568b64c13a99c7b_1789462661.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "description": "کرم ژل آبرسان دست",
+      "discount": "79%",
+      "oldprice": "1,600,000",
+      "realprice": "339,000"
+    }
+  ],
+  "picture1": [
+    {
+      "id": 1,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/f2448f1e127ce889845f7000af387e43be41b561_1794756459.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": "موبایل",
+      "price": "12,000,000"
+    },
+    {
+      "id": 2,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/079808b89471ecb3072e1e373624aeb20f09e15c_1794630973.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": "چوب",
+      "price": "125,000"
+    },
+    {
+      "id": 3,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/50145f9dde4e6936291e8b52ac6e895862a9564e_1794631037.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": " لپ تاب گیمینگ",
+      "price": "200,000,000"
+    },
+    {
+      "id": 4,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/59f6c0210ec4e5ece28e50f60141948495028786_1794408530.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": "لواشک",
+      "price": "80,000"
+    }
+  ],
+  "blackFriday": [
+    {
+      "id": 1,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/88f45995475d68c488b74804c66fef65df7c490e_1782126789.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "لپ تاپ 16 ایسوس",
+      "oldprice": "401,100,000",
+      "discount": "5%",
+      "price": "380,990,000"
+    },
+    {
+      "id": 2,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f2acf1f7a02034e1ed8e72a051918c37eb36a6f0_1786183434.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "شمش طلا 18 عیار ",
+      "oldprice": "350,100,000",
+      "discount": "6%",
+      "price": "330,000,000"
+    },
+    {
+      "id": 3,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a71f063fc41115cba7754152492aceee7ccf0a54_1780296936.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "لپ‌ تاپ 15 لنوو ",
+      "oldprice": "380,100,000",
+      "discount": "7%",
+      "price": "300,000,000"
+    },
+    {
+      "id": 4,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/3c515335c11cd595ac05983d0eebe75591b730b8_1791122770.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "لپ تاپ 15.6 ایسر ",
+      "oldprice": "259,000,000",
+      "discount": "9%",
+      "price": "220,000,000"
+    },
+    {
+      "id": 5,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e649741ab371aca3fb4d233c18857329f8c9f822_1791200228.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "لپ تاپ 15.3  لنوو",
+      "oldprice": "323,100,000",
+      "discount": "8%",
+      "price": "305,990,000"
+    },
+    {
+      "id": 6,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/2b3bbb6a3b8f8a5126972bd922206591ec24918f_1786974585.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "لپ تاپ 16 اچ‌ پی",
+      "oldprice": "500,100,000",
+      "discount": "6%",
+      "price": "490,990,000"
+    },
+    {
+      "id": 7,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d3ac69ed99b837acb248730193117c535d9f97a9_1786538649.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "لپ‌تاپ لنوو  Idea ",
+      "oldprice": "360,100,000",
+      "discount": "5%",
+      "price": "333,990,000"
+    },
+    {
+      "id": 8,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f6c5d106378c77abd2d43c727db5dbc27a2b2e7b_1784641722.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "شمش طلا 24 عیار  ",
+      "oldprice": "260,000,000",
+      "discount": "5%",
+      "price": "230,990,000"
+    },
+    {
+      "id": 9,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a631a9f410c06da6894d30543fba5c437c31f9db_1791290725.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "لپ تاپ 15.6  اچ‌ پی",
+      "oldprice": "410,100,000",
+      "discount": "6%",
+      "price": "400,990,000"
+    },
+    {
+      "id": 10,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/61edc98a0019d9914cced6300595e59cda41c1ae_1771937101.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
+      "title": "لپ تاپ 15.6 ایسوس  ",
+      "oldprice": "430,100,000",
+      "discount": "5%",
+      "price": "400,990,000"
+    }
+  ],
+  "picture2": [
+    {
+      "id": 1,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/4d6d04d20d8a21c3da920ace3c96a847b0150102_1795363415.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": "لوازم خودرو و موتور سیکلت",
+      "price": "40,000,000"
+    },
+    {
+      "id": 2,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/5ef71db3fbf3673618fa4a25eed8b66b88694957_1794916143.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": "شمش طلا 18 عیار ",
+      "price": "321,000,000"
+    },
+    {
+      "id": 3,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/1f50744f5e30ecc2a78a8707d8002bce78fba232_1795345853.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": "عینک ری بن",
+      "price": "25,000,000"
+    },
+    {
+      "id": 4,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/635e604738ce668e896fa8dfbe977c99cf9a689e_1795415573.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": " وی خوراکی",
+      "price": "2,900,000"
+    }
+  ],
+  "azadehPicture": [
+    {
+      "id": 1,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/09a98a13c782e12a245930b4515d243b17734a33_1740821989.jpg?x-oss-process=image/format,webp",
+      "title": "موبایل"
+    },
+    {
+      "id": 2,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/deb3f514c62761797eb6a49e1559268b8bce3219_1740821984.jpg?x-oss-process=image/format,webp",
+      "title": "پزشکی و سلامت"
+    },
+    {
+      "id": 3,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/151ec29bae111afd3b6a0e71cec5c4c26f1c3014_1740821986.jpg?x-oss-process=image/format,webp",
+      "title": "کالای دیجیتال"
+    },
+    {
+      "id": 4,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/0cdf9c404e509371c3177a334be948a7e500419c_1740821987.jpg?x-oss-process=image/format,webp",
+      "title": "شهر کتاب وهنر"
+    },
+    {
+      "id": 5,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/8a042388b93c5116604f35092a1fb35f8f0756be_1740821985.jpg?x-oss-process=image/format,webp",
+      "title": "خانه و آشپزخانه"
+    },
+    {
+      "id": 6,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/4d4582205d0d5045c2bd94c5e910bbb49ae4fd4e_1740821990.jpg?x-oss-process=image/format,webp",
+      "title": "ورزش و سفر"
+    },
+    {
+      "id": 7,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/d825f64f509cd5067a9022528c465e8ca705f60d_1740821988.jpg?x-oss-process=image/format,webp",
+      "title": "لوازم خانگی برقی"
+    },
+    {
+      "id": 8,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/f35b3eba7de8bf2432fff4f53abfa8cbaa6e71d6_1740821985.jpg?x-oss-process=image/format,webp",
+      "title": "کارت هدیه"
+    },
+    {
+      "id": 9,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/b196bbdea97f57bfac02dc1666d7401b16ee4bcb_1740821984.jpg?x-oss-process=image/format,webp",
+      "title": "آرایشی و بهداشتی"
+    },
+    {
+      "id": 10,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/7adb0cc6edc18a6d04b9ba3bdd424b1bcce47848_1740821986.jpg?x-oss-process=image/format,webp",
+      "title": "سوپر مارکتی"
+    },
+    {
+      "id": 11,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/b3d4eaefebe67ab8d849296ea2e7e113cde8094c_1740821988.jpg?x-oss-process=image/format,webp",
+      "title": "مدوپوشاک"
+    },
+    {
+      "id": 12,
+      "image": "https://dkstatics-public.digikala.com/digikala-static/d9cf2a2b44fb5337fde88e009e9e2c968122146e_1795019653.png?x-oss-process=image/format,webp",
+      "title": "مادر و کودک"
+    },
+    {
+      "id": 13,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/78135af4274ad7b7fcdaec7e5912689e5f5db96a_1740821985.jpg?x-oss-process=image/format,webp",
+      "title": "طلاو نقره"
+    },
+    {
+      "id": 14,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/9a4dfac524f8a865f9f69e38d5434fa69fe63e3b_1740821990.jpg?x-oss-process=image/format,webp",
+      "title": "بومی و محلی"
+    },
+    {
+      "id": 15,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/03552aa1293fec9f43477814ca62afdacdac18e3_1740821990.jpg?x-oss-process=image/format,webp",
+      "title": "خودرو و موتور"
+    },
+    {
+      "id": 16,
+      "image": "https://dkstatics-public.digikala.com/digikala-mega-menu/6f236efd9caae4d1c3177f37c483aa44c3092b6a_1753614680.jpg?x-oss-process=image/format,webp",
+      "title": "پت شاپ"
+    },
+    {
+      "id": 17,
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/fb6303218362cd2c48b40fef5da89ad33a5c04d7_1740821984.jpg?x-oss-process=image/format,webp",
+      "title": "ابزارآلات"
+    },
+    {
+      "id": 18,
+      "image": "https://dkstatics-public.digikala.com/digikala-static/ca2642ce575e428826fe580e255e097c3730d403_1795019752.png?x-oss-process=image/format,webp",
+      "title": "اسباب بازی"
+    }
+  ],
+  "towPicture1": [
+    {
+      "id": 1,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/eb77612a08dbf8ba451183c6240b890435e587e7_1794987637.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": "طلای مدوپد",
+      "price": "34,000,000"
+    },
+    {
+      "id": 2,
+      "image": "https://dkstatics-public.digikala.com/digikala-adservice-banners/eaf3a1845aaf7d874145bd1d9f8522a29027dcff_1794980040.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "title": "نسکافه",
+      "price": "290,000"
+    }
+  ],
+  "kerem": [
+    {
+      "id": 1,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/7f658f64c3a99ed837cc62e55c3b0b41feadf409_1789465861.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "کرم آبرسان دست و صورت مدل هیالورونیک اسید گلاما مدل بمب آبرسان ",
+      "oldprice": "1,600,000",
+      "discount": "86",
+      "price": "250,000"
+    },
+    {
+      "id": 2,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e244bbb0bdaa912c1cf75892228bd475d905b768_1789400615.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "کرم آبرسان صورت و گردن سیمپل مدل rich مناسب برای انواع پوست حجم 125 میلی‌لیتر",
+      "oldprice":"700,000",
+      "discount":"10",
+      "price": "679,000"
+    },
+    {
+      "id": 3,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e07eae88553625a1c40462677d73ca7287442f7b_1789468622.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "کرم آبرسان و مرطوب‌کننده صورت سیمپل مدل Hydrating Light مناسب برای انواع پوست حجم ۱۲۵ میلی‌لیتر",
+      "oldprice": "620,000",
+      "discount": "86",
+      "price": "583,570"
+    },
+    {
+      "id": 4,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/7e397ad97be7854ec433b9a862c8a188d66b75b4_1789021102.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "کرم آبرسان و مرطوب‌کننده صورت راکوتن ",
+      "oldprice": "597,000",
+      "discount": "39",
+      "price": "364,170"
+    },
+    {
+      "id": 5,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1d1fe752e2fc383b7781d50dcb953199e855fa50_1787591782.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "ژل کرم آبرسان دست ، صورت و گردن اورموس مدل Ultra Hydrating مناسب برای پوست چرب حجم 50 میلی‌لیتر",
+      "oldprice": "980,000",
+      "discount": "31",
+      "price": "675,200"
+    },
+    {
+      "id": 6,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a542dc55405e2c4a8f5719dbcc585643ada85d42_1787060798.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "آبرسان و کرم مرطوب کننده دست و صورت تیلسیم مدل خیار آواکادو ،آلوورا",
+      "oldprice": "555,000",
+      "discount": "35",
+      "price": "360,750"
+    },
+    {
+      "id": 7,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d14ddec06e9f7adc4766c6f61b9ee05d60e7408d_1786273763.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "کرم آبرسان دست و صورت کاریشما مدل هیالورونیک اسید، شی باتر و روغن آووکادو مناسب پوست های معمولی تا خشک حجم 120 میلی‌لیتر، حاوی نیاسینامید و روغن بادام شیرین، ضد لک و غیرکومدون‌زا،",
+      "oldprice": "198,000",
+      "discount": "66",
+      "price": "669,000"
+    },
+    {
+      "id": 8,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/54e80f42df3c2b8ed1ed1904784ea7c9af15b4d5_1786263637.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "کرم آبرسان دست و صورت کاریشما مدل هیالورونیک اسید، شی باتر و روغن آووکادو مناسب پوست های معمولی تا خشک حجم 120 میلی‌لیتر، حاوی نیاسینامید و روغن بادام شیرین، ضد لک و غیرکومدون‌زا،",
+      "oldprice": "198,000",
+      "discount": "66",
+      "price": "669,000"
+    },
+    {
+      "id": 9,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ef74e464659cd5933044eeb95b4abbae36b84029_1786115954.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "title": "کرم آبرسان دست و صورت کاریشما مدل هیالورونیک اسید، شی باتر و روغن آووکادو مناسب پوست های معمولی تا خشک حجم 120 میلی‌لیتر، حاوی نیاسینامید و روغن بادام شیرین، ضد لک و غیرکومدون‌زا،",
+      "oldprice": "198,000",
+      "discount": "66",
+      "price": "669,000"
+    }
+  ],
+  "headerIcons":[
+    {"id":1,"image":"https://dkstatics-public.digikala.com/superapp-pillar/d816c37bf76e74ca494540af6063943884d594d3_1795448037.png"},
+    {"id":2,"image":"https://dkstatics-public.digikala.com/superapp-pillar/c8cecf19e53b816f9c80ce1825e770699e3bcefd_1795596473.gif", "title":"دیجی کالا"},
+    {"id":3,"image":"https://dkstatics-public.digikala.com/superapp-pillar/f2f17cac3610e35207b51d267f039e0c90b2f871_1795276580.png","title":"سوپرمارکت"},
+    {"id":4,"image":"https://dkstatics-public.digikala.com/superapp-pillar/784a8d5b0aa64bb9e13f7d5e22d5870007085289_1795276648.gif","title":"بازار"},
+    {"id":5,"image":"https://dkstatics-public.digikala.com/superapp-pillar/5571c7c8e7aec917cc68ecd1155c94da86fbda7e_1795605592.png","title":"طلاو نقره"},
+    {"id":6,"image":"https://dkstatics-public.digikala.com/superapp-pillar/fcea2658fec12ecf170c7edf3d0e216f9875ccaf_1795276693.png","title":"استایل"},
+    {"id":7,"image":"https://dkstatics-public.digikala.com/superapp-pillar/4ba3f582423c719fa2368db3120331fcfc7dfe49_1795299121.gif","title":"خودرو"},
+    {"id":8,"image":"https://dkstatics-public.digikala.com/superapp-pillar/1feb4f9020b6683429fe780277670c69a93aeb4a_1795276707.png","title":"اعتبار خرید"},
+    {"id":9,"image":"https://dkstatics-public.digikala.com/superapp-pillar/e0be0e2228626a49536d8020d58c998e134d1359_1795276723.png","title":"گیشه"},
+    {"id":10,"image":"https://dkstatics-public.digikala.com/superapp-pillar/ce00d84c49c10878341d0a3f471f7ad64f45e0cc_1795276739.png","title":"دارو"},
+    {"id":11,"image":"https://dkstatics-public.digikala.com/superapp-file/e2812cfdd41b5dc2ff449006154ba3f938d82644_1779805098.png?x-oss-process=image/resize,w_300/quality,q_90","title":"هایپر مارکت"}
+  ],
+  "mobileRes": [
+    {
+      "id": 1,
+      "titlex": "انتخاب موبایل",
+      "link": "https://www.digikala.com/landing/mobile/",
+      "dropdown": []
+    },
+    {
+      "id": 2,
+      "titlex": "گوشی های اپل",
+      "link": "https://www.digikala.com/landing/mobile/",
+      "dropdown": [
+        {
+          "id": 12,
+          "title": "آیفون16",
+          "link": "https://www.digikala.com/tags/iphone-16/",
+          "dropdown": []
+        },
+        {
+          "id": 13,
+          "title": "آیفون17",
+          "link": "https://www.digikala.com/tags/iphone-17/",
+          "dropdown": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titlex": "برندهای مختلف گوشی موبایل",
+      "link": "https://www.digikala.com/landing/mobile_brands/",
+      "dropdown": [
+        {
+          "id": 14,
+          "title": "گوشی سامسونگ",
+          "link": "https://www.digikala.com/search/category-mobile-phone/samsung/",
+          "dropdown": []
+        },
+        {
+          "id": 15,
+          "title": "گوشی شیاِئومی",
+          "link": "https://www.digikala.com/search/category-mobile-phone/xiaomi/",
+          "dropdown": []
+        },
+        {
+          "id": 16,
+          "title": "گوشی نوکیا",
+          "link": "https://www.digikala.com/search/category-mobile-phone/nokia/?sort=7",
+          "dropdown": []
+        },
+        {
+          "id": 17,
+          "title": "گوشی ریلمی",
+          "link": "https://www.digikala.com/search/category-mobile-phone/realme/",
+          "dropdown": []
+        },
+        {
+          "id": 18,
+          "title": "گوشی سایفر",
+          "link": "https://www.digikala.com/search/category-mobile-phone/cypher/",
+          "dropdown": []
+        },
+        {
+          "id": 19,
+          "title": "گوشی آنر",
+          "link": "https://www.digikala.com/search/category-mobile-phone/honor/",
+          "dropdown": []
+        },
+        {
+          "id": 20,
+          "title": "گوشی نانتینگ فون",
+          "link": "https://www.digikala.com/search/category-mobile-phone/nothing/",
+          "dropdown": []
+        },
+        {
+          "id": 21,
+          "title": "گوشی وکال",
+          "link": "https://www.digikala.com/search/category-mobile-phone/vocal/",
+          "dropdown": []
+        },
+        {
+          "id": 22,
+          "title": "گوشی موتورولا",
+          "link": "https://www.digikala.com/search/category-mobile-phone/motorola/",
+          "dropdown": []
+        },
+        {
+          "id": 23,
+          "title": "گوشی تی سی ال",
+          "link": "https://www.digikala.com/search/category-mobile-phone/TCL/",
+          "dropdown": []
+        },
+        {
+          "id": 24,
+          "title": "گوشی هوآوی",
+          "link": "https://www.digikala.com/search/category-mobile-phone/huawei/",
+          "dropdown": []
+        },
+        {
+          "id": 25,
+          "title": "گوشی دارپا",
+          "link": "https://www.digikala.com/search/category-mobile-phone/daria/",
+          "dropdown": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titlex": "برندهای برتر",
+      "link": "https://www.digikala.com/search/category-mobile-phone/",
+      "dropdown": [
+        {
+          "id": 26,
+          "title": "سامسونگ",
+          "link": "https://www.digikala.com/brand/samsung/"
+        },
+        {
+          "id": 27,
+          "title": "اپل",
+          "link": "https://www.digikala.com/landing/apple-shop/"
+        },
+        {
+          "id": 28,
+          "title": "آنر",
+          "link": "https://www.digikala.com/brand-landing/honor/"
+        },
+        {
+          "id": 29,
+          "title": "هوآووی",
+          "link": "https://www.digikala.com/brand/huawei/"
+        },
+        {
+          "id": 30,
+          "title": "ریلمی",
+          "link": "https://www.digikala.com/brand/realme/"
+        },
+        {
+          "id": 31,
+          "title": "سایفر",
+          "link": "https://www.digikala.com/search/category-mobile-phone/cypher/"
+        },
+        {
+          "id": 32,
+          "title": "تی سی اچ",
+          "link": "https://www.digikala.com/brand-landing/tch/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titlex": "گوشی بر اساس قیمت",
+      "link": "https://www.digikala.com/search/category-mobile-phone/",
+      "dropdown": [
+        {
+          "id": 33,
+          "title": "گوشی ارزان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/division-economic/"
+        },
+        {
+          "id": 34,
+          "title": "گوشی موبایل قسطی",
+          "link": "https://www.mydigipay.com/credit/mobile/"
+        },
+        {
+          "id": 35,
+          "title": "گوشی تا 2 میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/up-to-29000000/"
+        },
+        {
+          "id": 36,
+          "title": "گوشی تا 5 میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 36,
+          "title": "گوشی تا 7  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 37,
+          "title": "گوشی تا 10  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 38,
+          "title": "گوشی تا 12  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 39,
+          "title": "گوشی تا 15  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+        },
+        {
+          "id": 40,
+          "title": "گوشی تا 20  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-155000000-up-to-209000000/"
+        },
+        {
+          "id": 41,
+          "title": "گوشی تا 25  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-155000000-up-to-209000000/"
+        },
+        {
+          "id": 42,
+          "title": "گوشی تا 30  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-155000000-up-to-209000000/"
+        },
+        {
+          "id": 43,
+          "title": "گوشی تا 40  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-355000000-up-to-409000000/"
+        },
+        {
+          "id": 44,
+          "title": "گوشی تا 50  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-355000000-up-to-409000000/"
+        },
+        {
+          "id": 45,
+          "title": "گوشی تا 50  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-400000000-up-to-509000000/"
+        },
+        {
+          "id": 46,
+          "title": "گوشی تا 70  میلیون تومان",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-500000000-up-to-709000000/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titlex": "گوشی بر اساس عملکرد",
+      "link": "https://www.digikala.com/landing/mobile_features/",
+      "dropdown": [
+        {
+          "id": 47,
+          "title": "گوشی گیمینگ",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 48,
+          "title": "گوشی 5 G",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 49,
+          "title": "گوشی دکمه ای",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 50,
+          "title": "گوشی ضد آب",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 51,
+          "title": "گوشی مناسب عکاسی",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 52,
+          "title": "گوشی میان رده",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 53,
+          "title": "گوشی دانش آموزی",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 54,
+          "title": "گوشی پرچمدار",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        },
+        {
+          "id": 55,
+          "title": "گوشی دوسیم کارت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/special-features-for-gaming/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titlex": "گوشی بر اساس حافظه داخلی",
+      "link": "https://www.digikala.com/landing/mobile_ram/",
+      "dropdown": [
+        {
+          "id": 56,
+          "title": "گوشی  64 گیگابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        },
+        {
+          "id": 57,
+          "title": "گوشی 128 گیگابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        },
+        {
+          "id": 58,
+          "title": "گوشی 256 گیگابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        },
+        {
+          "id": 59,
+          "title": "گوشی 512 گیگابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        },
+        {
+          "id": 60,
+          "title": "گوشی یک ترابایت",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/internal-memory-64-gb/"
+        }
+      ]
+    },
+
+    {
+      "id": 8,
+      "titlex": "رزولوشن عکس",
+      "link": "https://www.digikala.com/landing/mobile_camera/",
+      "dropdown": [
+        {
+          "id": 60,
+          "title": "گوشی با دوربین 48 مگاپیکسل",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/main-camera-resolution-50-megapixels/"
+        },
+        {
+          "id": 61,
+          "title": "گوشی با دوربین 50 مگاپیکسل",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/main-camera-resolution-50-megapixels/"
+        },
+        {
+          "id": 62,
+          "title": "گوشی با دوربین 64 مگاپیکسل",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/main-camera-resolution-50-megapixels/"
+        },
+        {
+          "id": 62,
+          "title": "گوشی با دوربین 108 مگاپیکسل",
+          "link": "https://www.digikala.com/search/facet/category-mobile-phone/main-camera-resolution-50-megapixels/"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "titlex": "لوازم جانبی موبایل",
+      "link": "https://www.digikala.com/search/category-mobile-accessories/",
+      "dropdown": [
+        {
+          "id": 63,
+          "title": "شارژر گوشی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 64,
+          "title": "شارژر وایرلس",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 64,
+          "title": "شارژر تایپ سی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 65,
+          "title": "کابل شارژر تایپ سی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 66,
+          "title": "قاب گوشی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 67,
+          "title": "گلس گوشی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 68,
+          "title": "شارژر فندکی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 69,
+          "title": "هولدر گوشی موبایل",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 70,
+          "title": "کابل شارژ و مبدل",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 71,
+          "title": "پاور بانک",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 72,
+          "title": "پاوراستیشن",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 73,
+          "title": "مونوپاد",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 74,
+          "title": "کاور ایرپاد",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 75,
+          "title": "هولدر گردنی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 76,
+          "title": "فن خنک کننده گوشی",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        },
+        {
+          "id": 77,
+          "title": "دسته بازی موبایل",
+          "link": "https://www.digikala.com/search/category-car-charger"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titlex": "قاب گوشی",
+      "link": "https://www.digikala.com/search/category-cell-phone-pouch-cover/product-list/?sort=7",
+      "dropdown": [
+        {
+          "id": 77,
+          "title": "قاب گوشی سامسونگ",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 78,
+          "title": "قاب گوشی اپل",
+          "link": "https://www.digikala.com/tags/iphone-cover/"
+        },
+        {
+          "id": 79,
+          "title": "قاب گوشی شیامی",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 80,
+          "title": "قاب گوشی ریلمی",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 81,
+          "title": "قاب گوشی پوکو",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 82,
+          "title": "قاب گوشی وکال",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titlex": "داغ ترین ها",
+      "link": "https://www.digikala.com/search/category-mobile-phone/product-list/?sort=7",
+      "dropdown": [
+        {
+          "id": 83,
+          "title": "آیفون 18",
+          "link": "https://www.digikala.com/tags/iphone-18/"
+        },
+        {
+          "id": 84,
+          "title": "گوشی اس 26",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 85,
+          "title": "آیفون 17",
+          "link": "https://www.digikala.com/tags/iphone-18/"
+        },
+        {
+          "id": 86,
+          "title": "گوشس اس 25 سامسونگ",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 87,
+          "title": "ردمی نوت 17",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 88,
+          "title": "ردمی نوت 15",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 89,
+          "title": "ردمی نوت 14 پرو",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 90,
+          "title": "ردمی نوتی 14 پرو پلاس",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 91,
+          "title": "گوشی سامسونگ سری S",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 92,
+          "title": "گوشی سامسونگ سری a",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 93,
+          "title": "گوشی سامسونگ سری m",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        },
+        {
+          "id": 94,
+          "title": "گلکسی A57",
+          "link": "https://www.digikala.com/tags/samsung-cover/"
+        }
+      ]
+    }
+  ],
+  "laptopRes": [
+    {
+      "id": 1,
+      "titlex": "انتخاب لپ تاب",
+      "link": "https://www.digikala.com/landing/laptop/",
+      "dropdown": []
+    },
+    {
+      "id": 2,
+      "titlex": "لپ تاب ایسوس",
+      "link": "https://www.digikala.com/landing/laptop/",
+      "dropdown": [
+        {
+          "id": 19,
+          "title": "لپ تاب vivobook",
+          "link": "https://www.digikala.com/tags/asus-vivobook/"
+        },
+        {
+          "id": 20,
+          "title": "لپ تاب Zenbook",
+          "link": "https://www.digikala.com/tags/asus-zenbook/"
+        },
+        {
+          "id": 21,
+          "title": "لپ تاب TUF Gaming",
+          "link": "https://www.digikala.com/tags/asus-zenbook/"
+        },
+        {
+          "id": 22,
+          "title": "لپ تاب ROG",
+          "link": "https://www.digikala.com/tags/rog-laptops/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titlex": "لپ تاب لنوو",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/lenovo/",
+      "dropdown": [
+        {
+          "id": 23,
+          "title": "لپ تاب v 15",
+          "link": "https://www.digikala.com/tags/lenovo-v15/"
+        },
+        {
+          "id": 24,
+          "title": "لپ تاب ideapad1",
+          "link": "https://www.digikala.com/tags/lenovo-ideapad-1/"
+        },
+        {
+          "id": 25,
+          "title": "لپ تاب ideapad slim 3",
+          "link": "https://www.digikala.com/tags/lenovo-slim-3/"
+        },
+        {
+          "id": 26,
+          "title": "لپ تاب thinkpad",
+          "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+        },
+        {
+          "id": 27,
+          "title": "لپ تاب LOQ",
+          "link": "https://www.digikala.com/tags/loq-laptops/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titlex": "مک بوک",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/apple/",
+      "dropdown": [
+        {
+          "id": 28,
+          "title": "مک بوک نوو",
+          "link": "https://www.digikala.com/tags/macbook-neo/"
+        },
+        {
+          "id": 29,
+          "title": "مک بوک  ایر m3",
+          "link": "https://www.digikala.com/tags/macbook-air-m3/"
+        },
+        {
+          "id": 30,
+          "title": "مک بوک  ایر m4",
+          "link": "https://www.digikala.com/tags/macbook-air-m4/"
+        },
+        {
+          "id": 31,
+          "title": "مک بوک  ایر m5",
+          "link": "https://www.digikala.com/tags/macbook-air-m5/"
+        },
+        {
+          "id": 32,
+          "title": "مک بوک   پرو m3",
+          "link": "https://www.digikala.com/tags/macbook-pro-m4/"
+        },
+        {
+          "id": 34,
+          "title": "مک بوک   پرو m5",
+          "link": "https://www.digikala.com/tags/macbook-pro-m5/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titlex": "لپ تاب سرفیس",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/microsoft/",
+      "dropdown": [
+        {
+          "id": 35,
+          "title": "لپ تاب سرفیس 5",
+          "link": "https://www.digikala.com/tags/surface-laptop-5/"
+        },
+        {
+          "id": 36,
+          "title": "لپ تاب سرفیس 6",
+          "link": "https://www.digikala.com/tags/surface-laptop-6/"
+        },
+        {
+          "id": 37,
+          "title": "لپ تاب سرفیس 7",
+          "link": "https://www.digikala.com/tags/surface-laptop-7/"
+        },
+        {
+          "id": 38,
+          "title": "لپ تاب سرفیس استودیو 2",
+          "link": "https://www.digikala.com/tags/laptop-studio-2/https://www.digikala.com/tags/macbook-pro-m5/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titlex": "سایر برندهای لپ تاب",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/",
+      "dropdown": [
+        {
+          "id": 39,
+          "title": "لپ تاب hp",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/hp/"
+        },
+        {
+          "id": 40,
+          "title": "لپ تاب دل",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/dell/"
+        },
+        {
+          "id": 41,
+          "title": "لپ تاب ایسر",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/acer/"
+        },
+        {
+          "id": 42,
+          "title": "لپ تاب msi",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/msi/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titlex": "بر اساس برند پردازنده",
+      "link": "https://www.digikala.com/landing/laptop-by-cpu/",
+      "dropdown": [
+        {
+          "id": 43,
+          "title": "لپ تاب با پردازنده intel",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-manufacturer-intel/"
+        },
+        {
+          "id": 44,
+          "title": "لپ تاب با پردازنده amd",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-manufacturer-amd/"
+        },
+        {
+          "id": 45,
+          "title": "لپ تاب با پردازنده snapdragon",
+          "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/msi/"
+        },
+        {
+          "id": 46,
+          "title": "لپ تاب با پردازنده celeron",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-series-celeron/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titlex": "بر اساس نسل پردازنده اینتل",
+      "link": "https://www.digikala.com/landing/laptop-by-cpu/",
+      "dropdown": [
+        {
+          "id": 47,
+          "title": "لپ تاب نسل 14",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-generation-intel-14-generation/"
+        },
+        {
+          "id": 48,
+          "title": "لپ تاب نسل 13",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-generation-intel-13-generation/"
+        },
+        {
+          "id": 49,
+          "title": "لپ تاب نسل 12",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/processor-generation-intel-12-generation/"
+        }
+      ]
+    },
+
+    {
+      "id": 9,
+      "titlex": "بر اساس ظرفیت حافظه رم",
+      "link": "https://www.digikala.com/landing/laptop/",
+      "dropdown": [
+        {
+          "id": 50,
+          "title": "لپ تاب با رم 64",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        },
+        {
+          "id": 51,
+          "title": "لپ تاب با رم 32",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        },
+        {
+          "id": 52,
+          "title": "لپ تاب با رم 16",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        },
+        {
+          "id": 53,
+          "title": "لپ تاب با رم 12",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        },
+        {
+          "id": 54,
+          "title": "لپ تاب با رم 8",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/ram-memory-capacity-64-gb/"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titlex": "بر اساس نوع حافظه رم",
+      "link": "https://www.digikala.com/landing/laptop/",
+      "dropdown": [
+        {
+          "id": 54,
+          "title": "لپ تاب با رم DDRS",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/type-of-ram-memory-ddr5/"
+        },
+        {
+          "id": 55,
+          "title": "لپ تاب با رم DDR4",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/type-of-ram-memory-ddr4/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titlex": "لپ تاب گیمینگ",
+      "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game/",
+      "dropdown": [
+        {
+          "id": 56,
+          "title": "لپ تاب گیمینگ ایسوس",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-asus/"
+        },
+        {
+          "id": 57,
+          "title": "لپ تاب گیمینگ لنوو",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-lenovo/"
+        },
+        {
+          "id": 58,
+          "title": "لپ تاب گیمینگ acer",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-acer/"
+        },
+        {
+          "id": 59,
+          "title": "لپ تاب گیمینگ hp",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-hp/"
+        },
+        {
+          "id": 60,
+          "title": "لپ تاب گیمینگ msi",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-msi/"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "titlex": "بر اساس مدل کارت گرافیک",
+      "link": "https://www.digikala.com/landing/laptop-by-gpu/",
+      "dropdown": [
+        {
+          "id": 61,
+          "title": "لپ تاب rtx 2050",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 62,
+          "title": "لپ تاب rtx 3050",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 63,
+          "title": "لپ تاب rtx 4050",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 64,
+          "title": "لپ تاب rtx 4060",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 65,
+          "title": "لپ تاب rtx 4070",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050//"
+        },
+        {
+          "id": 66,
+          "title": "لپ تاب rtx 5050",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 67,
+          "title": "لپ تاب rtx 5060",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 68,
+          "title": "لپ تاب rtx 5070",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 69,
+          "title": "لپ تاب rtx 5080",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        },
+        {
+          "id": 70,
+          "title": "لپ تاب rtx 5090",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "titlex": "بر اساس ظرفیت کارت گرافیک",
+      "link": "https://www.digikala.com/landing/laptop-by-gpu/",
+      "dropdown": [
+        {
+          "id": 71,
+          "title": "لپ تاب با گرافیک 2",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 73,
+          "title": "لپ تاب با گرافیک 4",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 74,
+          "title": "لپ تاب با گرافیک 6",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 75,
+          "title": "لپ تاب با گرافیک 8",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 76,
+          "title": "لپ تاب با گرافیک 12",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        },
+        {
+          "id": 77,
+          "title": "لپ تاب با گرافیک 16",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/gpu-dedicated-memory-two-gigabytes/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "titlex": "بر اساس نرخ نوسازی صفحه نمایش",
+      "link": "https://www.digikala.com/landing/laptop-refreshrate/",
+      "dropdown": [
+        {
+          "id": 78,
+          "title": "لپ تاب 120 هرتز",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/refresh-rate-120-hz/"
+        },
+        {
+          "id": 79,
+          "title": "لپ تاب 144 هرتز",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/refresh-rate-144-hz/"
+        },
+        {
+          "id": 80,
+          "title": "لپ تاب 165 هرتز",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/refresh-rate-144-hz/"
+        },
+        {
+          "id": 81,
+          "title": "لپ تاب 240 هرتز",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/refresh-rate-144-hz/"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "titlex": "قیمت لپ تاب",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/",
+      "dropdown": [
+        {
+          "id": 82,
+          "title": "لپ تاب تا 70 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-655000000-up-to-709000000/"
+        },
+        {
+          "id": 83,
+          "title": "لپ تاب تا 80 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-755000000-up-to-809000000/"
+        },
+        {
+          "id": 84,
+          "title": "لپ تاب تا 90 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-855000000-up-to-909000000/"
+        },
+        {
+          "id": 85,
+          "title": "لپ تاب تا 100 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-955000000-up-to-1009000000/"
+        },
+        {
+          "id": 86,
+          "title": "لپ تاب تا 120 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-1020000000-up-to-1220000000/"
+        },
+        {
+          "id": 87,
+          "title": "لپ تاب تا 150 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-1350000000-up-to-1600000000/"
+        },
+        {
+          "id": 88,
+          "title": "لپ تاب تا 200 میلیون",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-1650000000-up-to-2100000000/"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "titlex": "بر اساس کاربری",
+      "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/",
+      "dropdown": [
+        {
+          "id": 89,
+          "title": "لپ تاب دانشچویی",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/suitable-for-student-affairs/"
+        },
+        {
+          "id": 90,
+          "title": "لپ تاب گیمینگ",
+          "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game/"
+        },
+        {
+          "id": 91,
+          "title": "لپ تاب مالتی مدیا",
+          "link": "hhttps://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-multimedia-user/"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "titlex": "لوازم جانبی لپ تاب",
+      "link": "https://www.digikala.com/search/category-laptop-accessories/",
+      "dropdown": [
+        {
+          "id": 93,
+          "title": "کول پد",
+          "link": "https://www.digikala.com/search/category-stand-cooling-pad/"
+        },
+        {
+          "id": 94,
+          "title": "کیف لپ تاب",
+          "link": "https://www.digikala.com/search/category-laptop-bag/"
+        },
+        {
+          "id": 95,
+          "title": "شارژر لپ تاب",
+          "link": "https://www.digikala.com/search/category-laptop-charger/"
+        },
+        {
+          "id": 96,
+          "title": "ماوس",
+          "link": "https://www.digikala.com/search/category-mouse/"
+        },
+        {
+          "id": 97,
+          "title": "ماوس پد",
+          "link": "https://www.digikala.com/search/category-mouse-pad/"
+        },
+        {
+          "id": 98,
+          "title": "استیکر لپ تاب",
+          "link": "https://www.digikala.com/search/facet/category-laptop-other-accessories/laptop-other-accessories-types-sticker/"
+        },
+        {
+          "id": 99,
+          "title": "اسکین لپ تاب",
+          "link": "https://www.digikala.com/tags/laptop-skins/"
+        }
+      ]
+    }
+  ],
+  "digitalRes": [
+    {
+      "id": 1,
+      "titlex": "کنسول بازی",
+      "link": "https://www.digikala.com/search/category-game-console/",
+      "dropdown": [
+        {
+          "id": 30,
+          "title": "PS5",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony/"
+        },
+        {
+          "id": 31,
+          "title": "PS5 Slim",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony/"
+        },
+        {
+          "id": 32,
+          "title": "PS5 Pro",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony//"
+        },
+        {
+          "id": 33,
+          "title": "PS4",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony/"
+        },
+        {
+          "id": 34,
+          "title": "Xbox",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/microsoft/"
+        },
+        {
+          "id": 35,
+          "title": "Gamestick",
+          "link": "https://www.digikala.com/tags/gamestick/"
+        },
+        {
+          "id": 36,
+          "title": "Nintendo",
+          "link": "https://www.digikala.com/brand/nintendo/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titlex": "گیمینگ",
+      "link": "https://www.digikala.com/landing/gaming/",
+      "dropdown": [
+        {
+          "id": 37,
+          "title": "ست گیمینگ",
+          "link": "https://www.digikala.com/tags/gaming-set/"
+        },
+        {
+          "id": 38,
+          "title": "دسته بازی",
+          "link": "https://www.digikala.com/search/category-gamepad/"
+        },
+        {
+          "id": 39,
+          "title": "بازی PS5",
+          "link": "https://www.digikala.com/search/category-gamepad/"
+        },
+        {
+          "id": 40,
+          "title": "بازی PS4",
+          "link": "https://www.digikala.com/search/category-gamepad/"
+        },
+        {
+          "id": 41,
+          "title": "بازی ایکس باکس 360",
+          "link": "https://www.digikala.com/search/category-station-gaming-consoles/sony/"
+        },
+        {
+          "id": 42,
+          "title": "بازی PC",
+          "link": "https://www.digikala.com/search/category-pc-game/"
+        },
+        {
+          "id": 43,
+          "title": "دیسک های بازی",
+          "link": "https://www.digikala.com/search/category-pc-game/"
+        },
+        {
+          "id": 44,
+          "title": "فرمان بازی",
+          "link": "https://www.digikala.com/tags/racing-wheel/"
+        },
+        {
+          "id": 45,
+          "title": "صندلی گیمینگ",
+          "link": "https://www.digikala.com/tags/gaming-chair/"
+        },
+        {
+          "id": 46,
+          "title": "گیفت کارت",
+          "link": "https://www.digikala.com/search/category-gift-card/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titlex": "تبلت",
+      "link": "https://www.digikala.com/search/category-tablet/",
+      "dropdown": [
+        {
+          "id": 47,
+          "title": "تبلت سامسونگ",
+          "link": "https://www.digikala.com/search/category-tablet/samsung/"
+        },
+        {
+          "id": 48,
+          "title": "تبلت شیایومی",
+          "link": "https://www.digikala.com/search/category-tablet/xiaomi/"
+        },
+        {
+          "id": 49,
+          "title": "تبلت ویندوزی",
+          "link": "https://www.digikala.com/search/facet/category-tablet/operating-system-windows/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titlex": "سرفیس",
+      "link": "https://www.digikala.com/search/category-tablet/microsoft/",
+      "dropdown": [
+        {
+          "id": 50,
+          "title": "سرفیس پرو 8",
+          "link": "https://www.digikala.com/tags/surface-pro-8/"
+        },
+        {
+          "id": 51,
+          "title": "سرفیس پرو 9",
+          "link": "https://www.digikala.com/tags/surface-pro-9/"
+        },
+        {
+          "id": 52,
+          "title": "سرفیس پرو 10",
+          "link": "https://www.digikala.com/tags/surface-pro-9/"
+        },
+        {
+          "id": 53,
+          "title": "سرفیس پرو 11",
+          "link": "https://www.digikala.com/tags/surface-pro-9/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titlex": "ایپد",
+      "link": "https://www.digikala.com/search/category-tablet/apple/",
+      "dropdown": [
+        {
+          "id": 54,
+          "title": "ایپد ایر",
+          "link": "https://www.digikala.com/tags/ipad-air/"
+        },
+        {
+          "id": 55,
+          "title": "ایپد پرو",
+          "link": "https://www.digikala.com/tags/ipad-pro/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titlex": "کامپیوتر",
+      "link": "https://www.digikala.com/search/category-computer-parts/",
+      "dropdown": [
+        {
+          "id": 56,
+          "title": "all in one",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 57,
+          "title": "کامپیوتر کامل",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 58,
+          "title": "کامپیوتر گیمینگ",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 59,
+          "title": "mini pc",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 60,
+          "title": "قلم نوری",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 61,
+          "title": "رم ریدر",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        },
+        {
+          "id": 62,
+          "title": "ماوس پد",
+          "link": "https://www.digikala.com/search/category-assembled-cases/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titlex": "انتخاب مانیتور",
+      "link": "https://www.digikala.com/landing/monitors/",
+      "dropdown": [
+        {
+          "id": 63,
+          "title": "مانیتور OLED",
+          "link": "https://www.digikala.com/search/facet/category-monitor/panel-type-oled/"
+        },
+        {
+          "id": 64,
+          "title": "قیمت مانیتور",
+          "link": "https://www.digikala.com/search/category-monitor/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titlex": "اسپیکر",
+      "link": "https://www.digikala.com/search/category-speaker/",
+      "dropdown": [
+        {
+          "id": 65,
+          "title": "اسپیکر بلوتوثی",
+          "link": "https://www.digikala.com/search/category-speaker/"
+        },
+        {
+          "id": 66,
+          "title": "اسپیکر JBL",
+          "link": "https://www.digikala.com/search/category-speaker/jbl/"
+        },
+        {
+          "id": 67,
+          "title": "اسپیکرهارمن کاردن",
+          "link": "https://www.digikala.com/brand/harman-kardon/"
+        },
+        {
+          "id": 68,
+          "title": "اسپیکر سونی",
+          "link": "https://www.digikala.com/search/category-speaker/sony/"
+        },
+        {
+          "id": 69,
+          "title": "اسپیکر تسکو",
+          "link": "https://www.digikala.com/search/category-speaker/tsco/"
+        },
+        {
+          "id": 70,
+          "title": "اسپیکر مکسیدر",
+          "link": "https://www.digikala.com/search/category-speaker/maxeeder/"
+        },
+        {
+          "id": 71,
+          "title": "اسپیکر میکرولب",
+          "link": "https://www.digikala.com/search/category-speaker/microlab/"
+        },
+        {
+          "id": 72,
+          "title": "پارتی باکس",
+          "link": "https://www.digikala.com/tags/partybox-speaker/?sort=4"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titlex": "هدفون",
+      "link": "https://www.digikala.com/search/category-headphone/",
+      "dropdown": [
+        {
+          "id": 73,
+          "title": "هدفون بی سیم",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 74,
+          "title": "هدفون گیمینگ",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 75,
+          "title": "هدفون انکر",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 76,
+          "title": "هدفون اپل(ایرپاد)",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 77,
+          "title": "هدفون بیتس",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 78,
+          "title": "هدفون سونی",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 79,
+          "title": "هدفون سامسونگ",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 80,
+          "title": "هدفون شیایومی",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 81,
+          "title": "هدفون جی بی ال",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        },
+        {
+          "id": 82,
+          "title": "هدفون ریزر",
+          "link": "https://www.digikala.com/search/category-headphone/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titlex": "هدست",
+      "link": "https://www.digikala.com/search/category-headphone/?attribute_9651%5B0%5D=49183",
+      "dropdown": []
+    },
+    {
+      "id": 12,
+      "titlex": "ساعت ومچ بند هوشمند",
+      "link": "https://www.digikala.com/search/category-wearable-gadget/",
+      "dropdown": [
+        {
+          "id": 83,
+          "title": "ساعت هوشمند سامسونگ",
+          "link": "https://www.digikala.com/search/category-smart-watch/samsung/"
+        },
+        {
+          "id": 84,
+          "title": "ساعت هوشمند شیایومی",
+          "link": "https://www.digikala.com/search/category-smart-watch/xiaomi/"
+        },
+        {
+          "id": 85,
+          "title": "ساعت هوشمند گارمین",
+          "link": "https://www.digikala.com/search/category-smart-watch/garmin/"
+        },
+        {
+          "id": 86,
+          "title": "بند ساعت هوشمند",
+          "link": "https://www.digikala.com/search/category-watch-band/"
+        },
+        {
+          "id": 87,
+          "title": " لوازم جانبی ساعت هوشمند",
+          "link": "https://www.digikala.com/search/category-watch-accessorie/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "titlex": "اپل واچ",
+      "link": "https://www.digikala.com/search/category-smart-watch/apple/",
+      "dropdown": [
+        {
+          "id": 88,
+          "title": " اپل واچ اولترا 3",
+          "link": "https://www.digikala.com/tags/apple-watch-ultra-3/"
+        },
+        {
+          "id": 89,
+          "title": " اپل واچ اولترا 2",
+          "link": "https://www.digikala.com/tags/apple-watch-ultra-2/"
+        },
+        {
+          "id": 90,
+          "title": " اپل واچ 11",
+          "link": "https://www.digikala.com/tags/apple-watch-11/"
+        },
+        {
+          "id": 91,
+          "title": " اپل واچ 10",
+          "link": "https://www.digikala.com/tags/apple-watch-ultra-2/"
+        },
+        {
+          "id": 92,
+          "title": " اپل واچ SE",
+          "link": "https://www.digikala.com/tags/apple-watch-ultra-2/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "titlex": "انتخاب پاور بانک ",
+      "link": "https://www.digikala.com/landing/powerbank/",
+      "dropdown": [
+        {
+          "id": 93,
+          "title": "پاور بانک شیایومی",
+          "link": "https://www.digikala.com/search/category-power-bank/xiaomi/"
+        },
+        {
+          "id": 94,
+          "title": "پاور بانک انکر",
+          "link": "https://www.digikala.com/search/category-power-bank/anker/"
+        },
+        {
+          "id": 95,
+          "title": "پاور بانک اپل",
+          "link": "https://www.digikala.com/search/category-power-bank/apple/"
+        },
+        {
+          "id": 96,
+          "title": "پاور بانک سامسونگ",
+          "link": "https://www.digikala.com/search/category-power-bank/samsung/"
+        },
+        {
+          "id": 97,
+          "title": "پاور بانک انرجایز",
+          "link": "https://www.digikala.com/search/category-power-bank/energizer/"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "titlex": "دوربین",
+      "link": "https://www.digikala.com/search/category-digital-camera/",
+      "dropdown": [
+        {
+          "id": 98,
+          "title": "دوربین فیلم برداری",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 99,
+          "title": "دوربین سونی",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 100,
+          "title": "دوربین چاپ سریع",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 101,
+          "title": "دوربین کامپکت",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 102,
+          "title": "دوربین dslr",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 103,
+          "title": "رینگ لایت",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 104,
+          "title": "پایه دوربین",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 105,
+          "title": "لنز دوربین",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 106,
+          "title": "کارت حافظه",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        },
+        {
+          "id": 107,
+          "title": "گیمبال",
+          "link": "https://www.digikala.com/search/category-digital-camera/"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "titlex": "تجهیزات ذخیره سازی اطلاعات",
+      "link": "https://www.digikala.com/search/category-data-storage/",
+      "dropdown": [
+        {
+          "id": 109,
+          "title": "هارد ssd",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        },
+        {
+          "id": 110,
+          "title": "هارد اینترنال",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        },
+        {
+          "id": 111,
+          "title": "هارد اکسترنال",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        },
+        {
+          "id": 112,
+          "title": "هارد اکسترنال ssd",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        },
+        {
+          "id": 113,
+          "title": "باکس هارد",
+          "link": "https://www.digikala.com/search/category-data-storage/"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "titlex": "فلش",
+      "link": "https://www.digikala.com/search/category-usb-flash-memory/",
+      "dropdown": [
+        {
+          "id": 114,
+          "title": "فلش 256 گیگ",
+          "link": "https://www.digikala.com/search/facet/category-usb-flash-memory/capacity-256-gb-capacity-256-gb/"
+        },
+        {
+          "id": 115,
+          "title": "فلش 128 گیگ",
+          "link": "https://www.digikala.com/search/category-usb-flash-memory/"
+        },
+        {
+          "id": 116,
+          "title": "فلش 64 گیگ",
+          "link": "https://www.digikala.com/search/category-usb-flash-memory/"
+        },
+        {
+          "id": 117,
+          "title": "فلش 32 گیگ",
+          "link": "https://www.digikala.com/search/category-usb-flash-memory/"
+        },
+        {
+          "id": 118,
+          "title": "فلش 16",
+          "link": "https://www.digikala.com/search/category-usb-flash-memory/"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "titlex": "باتری",
+      "link": "https://www.digikala.com/search/category-battery-charger-and-accesories/",
+      "dropdown": [
+        {
+          "id": 119,
+          "title": "باتری لیتیومی",
+          "link": "https://www.digikala.com/search/category-camera-li-ion-battery/"
+        },
+        {
+          "id": 120,
+          "title": "باتری قلمی",
+          "link": "https://www.digikala.com/search/category-standard-batteries/"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "titlex": "پرینتر",
+      "link": "https://www.digikala.com/search/category-printer/",
+      "dropdown": [
+        {
+          "id": 121,
+          "title": "پرینتر سه بعدی",
+          "link": "https://www.digikala.com/search/category-printer/"
+        },
+        {
+          "id": 122,
+          "title": "پرینتر حرارتی",
+          "link": "https://www.digikala.com/search/category-printer/"
+        },
+        {
+          "id": 123,
+          "title": "پرینتر رنگی",
+          "link": "https://www.digikala.com/search/category-printer/"
+        },
+        {
+          "id": 124,
+          "title": "پرینترلیبل زن",
+          "link": "https://www.digikala.com/search/category-printer/"
+        },
+        {
+          "id": 125,
+          "title": "پرینتراچ پی",
+          "link": "https://www.digikala.com/search/category-printer/"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "titlex": "ماشین های اداری",
+      "link": "https://www.digikala.com/search/category-office-machines/",
+      "dropdown": [
+        {
+          "id": 126,
+          "title": "کابل پرینتر",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 127,
+          "title": "کارتیج",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 128,
+          "title": "اسکنر",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 129,
+          "title": "تلفن",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 130,
+          "title": "تلفن ویپ",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 131,
+          "title": "بارکد خوان",
+          "link": "https://www.digikala.com/search/category-office-machines/"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "titlex": "تجهیزات شبکه و ارتباطات",
+      "link": "https://www.digikala.com/search/category-network/",
+      "dropdown": [
+        {
+          "id": 132,
+          "title": "هاب USB",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 133,
+          "title": "سوییچ",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 134,
+          "title": "هاب سوییچ",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 135,
+          "title": "تجهیزات ویدیویی",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 136,
+          "title": "کارت شبکه",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 137,
+          "title": "کامپیوتر سرور",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 138,
+          "title": "رک شبکه و سرور",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 139,
+          "title": "پچ اپل",
+          "link": "https://www.digikala.com/search/category-network/"
+        },
+        {
+          "id": 140,
+          "title": "پرینت سرور",
+          "link": "https://www.digikala.com/search/category-network/"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "titlex": "مودم",
+      "link": "https://www.digikala.com/search/category-game-console/",
+      "dropdown": [
+        {
+          "id": 141,
+          "title": "مودم جیبی",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        },
+        {
+          "id": 142,
+          "title": "مودم ایرانسلی",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/https://www.digikala.com/search/category-office-machines/"
+        },
+        {
+          "id": 143,
+          "title": "مودم همراه اول",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        },
+        {
+          "id": 144,
+          "title": "توسعه دهنده محدوده بی سیم",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        },
+        {
+          "id": 145,
+          "title": "روتر و اکسس پونت",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        },
+        {
+          "id": 146,
+          "title": "مودم فیبر نوری",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "titlex": "تجهیزات امنیتی و نطارتی",
+      "link": "https://www.digikala.com/search/category-security-and-surveillance-equipment/",
+      "dropdown": [
+        {
+          "id": 147,
+          "title": "دوربین مدار بسته",
+          "link": "https://www.digikala.com/search/category-security-and-surveillance-equipment/"
+        },
+        {
+          "id": 148,
+          "title": "پایه دوربین مدار بسته",
+          "link": "https://www.digikala.com/search/category-security-and-surveillance-equipment/"
+        },
+        {
+          "id": 149,
+          "title": "ماکت دوربین مدار بسته",
+          "link": "https://www.digikala.com/search/category-modem-router-adsl/"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "titlex": "قطعات کامپیوتر",
+      "link": "https://www.digikala.com/search/category-computer-devices/",
+      "dropdown": [
+        {
+          "id": 150,
+          "title": "پردازنده (cpu)",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 151,
+          "title": "کارت گرافیک",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 152,
+          "title": "مادر بورد",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 153,
+          "title": "رم کامپیوتر",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 154,
+          "title": "کیس کامپیوتر",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 155,
+          "title": "دانگل بلوتوث",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        },
+        {
+          "id": 156,
+          "title": "خمیر سیلیکون",
+          "link": "https://www.digikala.com/search/category-computer-devices/"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "titlex": "کیبورد",
+      "link": "https://www.digikala.com/search/category-keyboard/",
+      "dropdown": [
+        {
+          "id": 157,
+          "title": "کیبورد گیمینگ",
+          "link": "https://www.digikala.com/search/category-keyboard/"
+        },
+        {
+          "id": 158,
+          "title": "کیبورد بی سیم",
+          "link": "https://www.digikala.com/search/category-keyboard/"
+        },
+        {
+          "id": 159,
+          "title": "کیبورد مکانیکال",
+          "link": "https://www.digikala.com/search/category-keyboard/"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "titlex": "ماوس",
+      "link": "https://www.digikala.com/search/category-mouse/",
+      "dropdown": [
+        {
+          "id": 160,
+          "title": "ماوس گیمینگ",
+          "link": "https://www.digikala.com/search/category-mouse/"
+        },
+        {
+          "id": 161,
+          "title": "ماوس بی سیم",
+          "link": "https://www.digikala.com/search/category-mouse/"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "titlex": "خانه هوشمند",
+      "link": "https://www.digikala.com/tags/smart-home/?sort=7",
+      "dropdown": [
+        {
+          "id": 162,
+          "title": "نور و روشنایی هوشمند",
+          "link": "https://www.digikala.com/tags/iot-home-lighting/"
+        },
+        {
+          "id": 162,
+          "title": "کلید و پریز هوشمند",
+          "link": "https://www.digikala.com/tags/iot-plugs-outlets/"
+        },
+        {
+          "id": 162,
+          "title": "سنسور هوشمند",
+          "link": "https://www.digikala.com/tags/smart-home/?sort=7"
+        },
+        {
+          "id": 162,
+          "title": "هاب  و دستیار صوتی هوشمند",
+          "link": "https://www.digikala.com/tags/iot-assistant/"
+        },
+        {
+          "id": 162,
+          "title": "جارو هوشمند(رباتیک)",
+          "link": "https://www.digikala.com/tags/smart-home/?sort=7"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "titlex": "برند های برتر",
+      "link": "https://www.digikala.com/search/electronic-devices/",
+      "dropdown": [
+        {
+          "id": 163,
+          "title": "شیایومی",
+          "link": "https://www.digikala.com/brand/xiaomi/"
+        },
+        {
+          "id": 165,
+          "title": "سامسونگ",
+          "link": "https://www.digikala.com/brand/xiaomi/"
+        },
+        {
+          "id": 166,
+          "title": "اپل",
+          "link": "https://www.digikala.com/landing/apple-shop/"
+        },
+        {
+          "id": 167,
+          "title": "هوآووی",
+          "link": "https://www.digikala.com/search/category-mobile-phone/huawei/"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "titlex": "داغ ترین ها",
+      "link": "https://www.digikala.com/search/electronic-devices/?sort=7",
+      "dropdown": [
+        {
+          "id": 167,
+          "title": "FC27 PS5",
+          "link": "https://www.digikala.com/product/dkp-22576031/%D8%A8%D8%A7%D8%B2%DB%8C-ea-sports-fc-27-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-ps5/"
+        },
+        {
+          "id": 168,
+          "title": "هدفون نانتینگ 1",
+          "link": "https://www.digikala.com/product/dkp-20259522/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D9%86%D8%A7%D8%AA%DB%8C%D9%86%DA%AF-%D9%85%D8%AF%D9%84-headphone-1/"
+        },
+        {
+          "id": 169,
+          "title": "نینتندو",
+          "link": "https://www.digikala.com/product/dkp-20259522/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D9%86%D8%A7%D8%AA%DB%8C%D9%86%DA%AF-%D9%85%D8%AF%D9%84-headphone-1/"
+        },
+        {
+          "id": 170,
+          "title": "قاب آیپد",
+          "link": "https://www.digikala.com/tags/ipad-cover/"
+        }
+      ]
+    }
+  ],
+  "lvazemRes": [
+    {
+      "id": 1,
+      "titlex": "جهیزیه",
+      "link": "https://www.digikala.com/landing/dowry/",
+      "dropdown": []
+    },
+    {
+      "id": 2,
+      "titlex": "تهویه,سرمایش و گرمایش",
+      "link": "https://www.digikala.com/search/category-airtreatment/",
+      "dropdown": [
+        {
+          "id": 19,
+          "title": "هیتروبخاری برقی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 20,
+          "title": "شوفاژ برقی",
+          "link": "https://www.digikala.com/search/category-heater/"
+        },
+        {
+          "id": 21,
+          "title": "بخاری نفتی",
+          "link": "https://www.digikala.com/search/facet/category-gas-heater/fuel-type-kerosene/"
+        },
+        {
+          "id": 22,
+          "title": "رادیاتور",
+          "link": "https://www.digikala.com/search/category-ts-radiator/"
+        },
+        {
+          "id": 23,
+          "title": "تصفیه کننده هوا",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 24,
+          "title": "کولر سلولزی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 25,
+          "title": "کولر گازی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 26,
+          "title": "کولرآبی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 27,
+          "title": "پنکه",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 28,
+          "title": "پنکه شارژی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 29,
+          "title": "پکیج دیواری",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 30,
+          "title": "آبگرمکن",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 31,
+          "title": "بخاری گازی",
+          "link": "https://www.digikala.com/landing/dowry/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titlex": "ماشین لباسشویی",
+      "link": "https://www.digikala.com/search/category-washing-machines/",
+      "dropdown": [
+        {
+          "id": 32,
+          "title": "ماشین لباسشویی ال جی",
+          "link": "https://www.digikala.com/search/category-washing-machines/lg/"
+        },
+        {
+          "id": 33,
+          "title": "ماشین لباسشویی دوو",
+          "link": "https://www.digikala.com/search/category-washing-machines/daewoo/"
+        },
+        {
+          "id": 34,
+          "title": "ماشین لباسشویی ایکس ویژن",
+          "link": "https://www.digikala.com/search/category-washing-machines/x-vision/"
+        },
+        {
+          "id": 35,
+          "title": "ماشین لباسشویی پاکشوما",
+          "link": "https://www.digikala.com/search/category-washing-machines/pakshoma/"
+        },
+        {
+          "id": 36,
+          "title": "ماشین لباسشویی اسنوا",
+          "link": "https://www.digikala.com/search/category-washing-machines/snowa/"
+        },
+        {
+          "id": 37,
+          "title": "مینی واش",
+          "link": "https://www.digikala.com/search/category-diaper-cleaner/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titlex": "جارو برقی",
+      "link": "https://www.digikala.com/search/category-vaccum-cleaner/",
+      "dropdown": [
+        {
+          "id": 38,
+          "title": "جارو رباتیک",
+          "link": "https://www.digikala.com/search/category-vaccum-cleaner/"
+        },
+        {
+          "id": 40,
+          "title": "جارو شارژی",
+          "link": "https://www.digikala.com/search/category-vaccum-cleaner/"
+        },
+        {
+          "id": 41,
+          "title": "لوازم جانبی جارو برقی و بخارشور",
+          "link": "https://www.digikala.com/search/category-vaccum-cleaner/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titlex": "ماشین ظرفشویی",
+      "link": "https://www.digikala.com/search/category-dishwasher/",
+      "dropdown": [
+        {
+          "id": 42,
+          "title": "ماشین ظرفشویی بوش",
+          "link": "https://www.digikala.com/search/category-dishwasher/bosch/"
+        },
+        {
+          "id": 43,
+          "title": "ماشین ظرفشویی ال جی",
+          "link": "https://www.digikala.com/search/category-dishwasher/bosch/"
+        },
+        {
+          "id": 44,
+          "title": "ماشین ظرفشویی دوو",
+          "link": "https://www.digikala.com/search/category-dishwasher/bosch/"
+        },
+        {
+          "id": 45,
+          "title": "ماشین ظرفشویی پاکشوما",
+          "link": "https://www.digikala.com/landing/dowry/"
+        },
+        {
+          "id": 46,
+          "title": "ماشین ظرفشویی ایکس ویژن",
+          "link": "https://www.digikala.com/search/category-dishwasher/bosch/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titlex": "صوتی و تصویری",
+      "link": "https://www.digikala.com/search/category-video-audio-entertainment/",
+      "dropdown": [
+        {
+          "id": 47,
+          "title": "رادیو",
+          "link": "https://www.digikala.com/search/category-radio/"
+        },
+        {
+          "id": 48,
+          "title": "ساندبار",
+          "link": "https://www.digikala.com/search/category-soundbar/"
+        },
+        {
+          "id": 49,
+          "title": "ویدیوپروژکتور",
+          "link": "https://www.digikala.com/search/category-data-video-projector/"
+        },
+        {
+          "id": 50,
+          "title": "اندروید باکس",
+          "link": "https://www.digikala.com/search/category-android-box/"
+        },
+        {
+          "id": 51,
+          "title": "پخش کننده خانگی",
+          "link": "https://www.digikala.com/search/category-android-box/"
+        },
+        {
+          "id": 52,
+          "title": "لوازم جانبی صوتی و تصویری",
+          "link": "https://www.digikala.com/search/category-android-box/"
+        },
+        {
+          "id": 53,
+          "title": "ریموت کنترل",
+          "link": "https://www.digikala.com/search/category-android-box/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titlex": "یخچال فریزر",
+      "link": "https://www.digikala.com/search/category-refrigerator-freezer/",
+      "dropdown": [
+        {
+          "id": 54,
+          "title": "یخچال فریزر ساید بای ساید",
+          "link": "https://www.digikala.com/search/facet/category-refrigerator-freezer/refrigerator-freezer-types-side-by-side/"
+        },
+        {
+          "id": 55,
+          "title": "یخچال فریزر دوقلو",
+          "link": "https://www.digikala.com/search/facet/category-refrigerator-freezer/refrigerator-freezer-types-side-by-side/"
+        },
+        {
+          "id": 56,
+          "title": "یخچال فریزر هتلی",
+          "link": "https://www.digikala.com/search/facet/category-refrigerator-freezer/refrigerator-freezer-types-side-by-side/"
+        },
+        {
+          "id": 57,
+          "title": "یخچال فریزرکمبی",
+          "link": "https://www.digikala.com/search/facet/category-refrigerator-freezer/refrigerator-freezer-types-side-by-side/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titlex": "تلویزیون",
+      "link": "https://www.digikala.com/search/category-tv2/",
+      "dropdown": [
+        {
+          "id": 58,
+          "title": "تلویزیون سونی",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        },
+        {
+          "id": 59,
+          "title": "تلویزیون هایسنس",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        },
+        {
+          "id": 60,
+          "title": "تلویزیون جی پلاس",
+          "link": "https://www.digikala.com/search/category-tv2/dowry/"
+        },
+        {
+          "id": 61,
+          "title": "تلویزیون ایکس ویژن",
+          "link": "https://www.digikala.com/search/category-tv2/dowry/"
+        },
+        {
+          "id": 62,
+          "title": "تلویزیون اندروید",
+          "link": "https://www.digikala.com/search/category-tv2/dowry/"
+        },
+        {
+          "id": 63,
+          "title": "تلویزیون k4",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        },
+        {
+          "id": 64,
+          "title": "تلویزیون گیمینگ",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        },
+        {
+          "id": 65,
+          "title": "تلویزیون OLED",
+          "link": "https://www.digikala.com/search/category-tv2/"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "titlex": " تلویزیون بر اساس سایز",
+      "link": "https://www.digikala.com/landing/dowry/",
+      "dropdown": [
+        {
+          "id": 65,
+          "title": "تلویزیون 85 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-85-inch/"
+        },
+        {
+          "id": 66,
+          "title": "تلویزیون 75 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-75-inch/"
+        },
+        {
+          "id": 67,
+          "title": "تلویزیون 70 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-70-inch/"
+        },
+        {
+          "id": 68,
+          "title": "تلویزیون 65 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-65-inch/"
+        },
+        {
+          "id": 69,
+          "title": "تلویزیون 60 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-60-inch/"
+        },
+        {
+          "id": 70,
+          "title": "تلویزیون 55 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-55-inch/"
+        },
+        {
+          "id": 71,
+          "title": "تلویزیون 50 اینچ",
+          "link": "https://www.digikala.com/search/facet/category-tv2/size-50-inch/"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titlex": " لوازم پخت وپز",
+      "link": "https://www.digikala.com/search/category-cooking/",
+      "dropdown": [
+        {
+          "id": 72,
+          "title": "تخم مرغ پز",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 73,
+          "title": "سرخ کن بدون روغن(air fryer)",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 74,
+          "title": "مایکروویو",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 75,
+          "title": "اجاق گاز",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 76,
+          "title": "پلوپز",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 77,
+          "title": "ساندویچ ساز و وافل ساز",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 78,
+          "title": "آون توستر",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 79,
+          "title": "گریل و باربیکیو",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        },
+        {
+          "id": 80,
+          "title": "توستر",
+          "link": "https://www.digikala.com/search/category-cooking/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titlex": " اتو",
+      "link": "https://www.digikala.com/search/category-iron/",
+      "dropdown": [
+        {
+          "id": 81,
+          "title": "اتو پرس",
+          "link": "https://www.digikala.com/search/category-iron/"
+        },
+        {
+          "id": 82,
+          "title": "اتو ایستاده",
+          "link": "https://www.digikala.com/search/category-iron/"
+        },
+        {
+          "id": 83,
+          "title": "اتو بخار",
+          "link": "https://www.digikala.com/search/category-iron/"
+        },
+        {
+          "id": 84,
+          "title": "بخارگر",
+          "link": "https://www.digikala.com/search/category-iron/"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "titlex": " نوشیدنی ساز",
+      "link": "https://www.digikala.com/search/category-drink-maker/",
+      "dropdown": [
+        {
+          "id": 85,
+          "title": "قهوه ساز",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 86,
+          "title": "اسپرسو ساز",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 87,
+          "title": "چای ساز",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 88,
+          "title": "کتری برقی",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 89,
+          "title": "سماور برقی",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 90,
+          "title": "آبسرد کن",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 91,
+          "title": "آبمیوه گیری",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 92,
+          "title": "آب مرکبات گیر",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        },
+        {
+          "id": 93,
+          "title": "آسیاب قهوه",
+          "link": "https://www.digikala.com/search/category-drink-maker/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "titlex": " چرخ خیاطی",
+      "link": "https://www.digikala.com/search/category-sewing-machine/",
+      "dropdown": [
+        {
+          "id": 94,
+          "title": "چرخ خیاطی صنعتی",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 95,
+          "title": "چرخ خیاطی خانگی",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 96,
+          "title": "چرخ خیاطی ژانومه",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 97,
+          "title": "چرخ خیاطی کاچیان",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "titlex": " خردکن وغذاساز",
+      "link": "https://www.digikala.com/landing/dowry/",
+      "dropdown": [
+        {
+          "id": 98,
+          "title": "گوشت کوب برقی",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 99,
+          "title": "غذاساز",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 100,
+          "title": "همزن",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 101,
+          "title": "مخلوط کن",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 102,
+          "title": "چرخ گوشت",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 103,
+          "title": "خرد کن",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        },
+        {
+          "id": 104,
+          "title": "آسیاب",
+          "link": "https://www.digikala.com/search/category-sewing-machine/"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "titlex": " بخارشو",
+      "link": "https://www.digikala.com/search/category-steam-cleaner/",
+      "dropdown": []
+    },
+    {
+      "id": 16,
+      "titlex": " تصفیه آب",
+      "link": "https://www.digikala.com/search/category-water-filters/",
+      "dropdown": [
+        {
+          "id": 105,
+          "title": "فیلتر تصویه آب",
+          "link": "https://www.digikala.com/product-list/plp_126906580/?sort=7"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "titlex": "لوازم توکار",
+      "link": "https://www.digikala.com/search/category-built-in-appliances/",
+      "dropdown": [
+        {
+          "id": 106,
+          "title": "فر",
+          "link": "https://www.digikala.com/search/category-built-in-appliances/"
+        },
+        {
+          "id": 107,
+          "title": "هود",
+          "link": "https://www.digikala.com/search/category-built-in-appliances/"
+        },
+        {
+          "id": 108,
+          "title": "گاز صفحه ای",
+          "link": "https://www.digikala.com/search/category-built-in-appliances/"
+        },
+        {
+          "id": 109,
+          "title": "سینک ظرفشویی",
+          "link": "https://www.digikala.com/search/category-built-in-appliances/"
+        }
+      ]
+    }
+  ]
+  
+}

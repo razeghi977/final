@@ -1,0 +1,44 @@
+.swiper {
+  width: 100%;
+  height: auto;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.shegeft-swiper .swiper-button-next,
+.shegeft-swiper .swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 9999px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+  color: #333;
+}
+
+.shegeft-swiper .swiper-button-next::after,
+.shegeft-swiper .swiper-button-prev::after {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.shegeft-swiper .swiper-button-disabled {
+  opacity: 0;
+}
+.shegeft-swiper,
+.shegeft-swiper .swiper-wrapper,
+.shegeft-swiper .swiper-slide {
+  background: transparent;
+}
+
+.shegeft-swiper .swiper-slide {
+  height: auto;
+  display: block;
+   display: flex;
+  text-align: initial;
+}
