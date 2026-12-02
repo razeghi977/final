@@ -9,7 +9,7 @@ import Profile from "../Pages/Profile/Profile";
 
 const App = () => {
     return ( 
-        <BrowserRouter>
+        <BrowserRouter basename="/final">
          <Routes>
             <Route path="/" element={<Home/>}/>
             <Route path="/kala" element={<Kala/>}/>
