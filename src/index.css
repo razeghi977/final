@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@plugin "daisyui"{
+  themes:light --default;
+}
+@font-face {
+  font-family: "digikala";
+  src: url("/Fonts/digikala-fonts.woff2") format("woff2");
+}
+
+@theme {
+  --font-digikala: "digikala", sans-serif;
+}
+.mobile-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #A2A2A2 #f3f4f6; /* thumb مشکی، track خاکستری روشن */
+}َ
+
+.mobile-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.mobile-scroll::-webkit-scrollbar-track {
+  background: #f3f4f6; /* bg اسکرول‌بار */
+}
+.mobile-scroll::-webkit-scrollbar-thumb {
+  background: #A2A2A2; /* مشکی */
+  border-radius: 9999px;
+}
+.swiper-rtl .swiper-button-next, .swiper-rtl~.swiper-button-next, .swiper-button-prev, .swiper-button-prev{
+  border-radius: 50%;
+  border:1px solid lightgray;
+  background-color: white;
+}
+.swiper-navigation-icon{
+  width:10px !important;
+  height: 10px !important;
+}
+.swiper-navigation-icon path{
+  fill:#7c7c7c;
+  stroke:black;
+  stroke-width: 2px;
+
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
